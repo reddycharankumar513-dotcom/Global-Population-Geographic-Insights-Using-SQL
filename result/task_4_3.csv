@@ -1,0 +1,240 @@
+﻿Country,Continent,Population,PopulationSharePct
+Nigeria,Africa,111506000,14.21
+Egypt,Africa,68470000,8.73
+Ethiopia,Africa,62565000,7.98
+"Congo, The Democratic Republic of the",Africa,51654000,6.58
+South Africa,Africa,40377000,5.15
+Tanzania,Africa,33517000,4.27
+Algeria,Africa,31471000,4.01
+Kenya,Africa,30080000,3.83
+Sudan,Africa,29490000,3.76
+Morocco,Africa,28351000,3.61
+Uganda,Africa,21778000,2.78
+Ghana,Africa,20212000,2.58
+Mozambique,Africa,19680000,2.51
+Madagascar,Africa,15942000,2.03
+Cameroon,Africa,15085000,1.92
+Côte d’Ivoire,Africa,14786000,1.88
+Angola,Africa,12878000,1.64
+Burkina Faso,Africa,11937000,1.52
+Zimbabwe,Africa,11669000,1.49
+Mali,Africa,11234000,1.43
+Malawi,Africa,10925000,1.39
+Niger,Africa,10730000,1.37
+Somalia,Africa,10097000,1.29
+Tunisia,Africa,9586000,1.22
+Senegal,Africa,9481000,1.21
+Zambia,Africa,9169000,1.17
+Rwanda,Africa,7733000,0.99
+Chad,Africa,7651000,0.98
+Guinea,Africa,7430000,0.95
+Burundi,Africa,6695000,0.85
+Benin,Africa,6097000,0.78
+Libyan Arab Jamahiriya,Africa,5605000,0.71
+Sierra Leone,Africa,4854000,0.62
+Togo,Africa,4629000,0.59
+Eritrea,Africa,3850000,0.49
+Central African Republic,Africa,3615000,0.46
+Liberia,Africa,3154000,0.4
+Congo,Africa,2943000,0.38
+Mauritania,Africa,2670000,0.34
+Lesotho,Africa,2153000,0.27
+Namibia,Africa,1726000,0.22
+Botswana,Africa,1622000,0.21
+Gambia,Africa,1305000,0.17
+Gabon,Africa,1226000,0.16
+Guinea-Bissau,Africa,1213000,0.15
+Mauritius,Africa,1158000,0.15
+Swaziland,Africa,1008000,0.13
+Réunion,Africa,699000,0.09
+Djibouti,Africa,638000,0.08
+Comoros,Africa,578000,0.07
+Equatorial Guinea,Africa,453000,0.06
+Cape Verde,Africa,428000,0.05
+Western Sahara,Africa,293000,0.04
+Mayotte,Africa,149000,0.02
+Sao Tome and Principe,Africa,147000,0.02
+Seychelles,Africa,77000,0.01
+Saint Helena,Africa,6000,0.0
+British Indian Ocean Territory,Africa,0,0.0
+Antarctica,Antarctica,0,NULL
+French Southern territories,Antarctica,0,NULL
+Bouvet Island,Antarctica,0,NULL
+Heard Island and McDonald Islands,Antarctica,0,NULL
+South Georgia and the South Sandwich Islands,Antarctica,0,NULL
+China,Asia,1277558000,34.48
+India,Asia,1013662000,27.36
+Indonesia,Asia,212107000,5.72
+Pakistan,Asia,156483000,4.22
+Bangladesh,Asia,129155000,3.49
+Japan,Asia,126714000,3.42
+Vietnam,Asia,79832000,2.15
+Philippines,Asia,75967000,2.05
+Iran,Asia,67702000,1.83
+Turkey,Asia,66591000,1.8
+Thailand,Asia,61399000,1.66
+South Korea,Asia,46844000,1.26
+Myanmar,Asia,45611000,1.23
+Uzbekistan,Asia,24318000,0.66
+North Korea,Asia,24039000,0.65
+Nepal,Asia,23930000,0.65
+Iraq,Asia,23115000,0.62
+Afghanistan,Asia,22720000,0.61
+Taiwan,Asia,22256000,0.6
+Malaysia,Asia,22244000,0.6
+Saudi Arabia,Asia,21607000,0.58
+Sri Lanka,Asia,18827000,0.51
+Yemen,Asia,18112000,0.49
+Kazakstan,Asia,16223000,0.44
+Syria,Asia,16125000,0.44
+Cambodia,Asia,11168000,0.3
+Azerbaijan,Asia,7734000,0.21
+Hong Kong,Asia,6782000,0.18
+Israel,Asia,6217000,0.17
+Tajikistan,Asia,6188000,0.17
+Laos,Asia,5433000,0.15
+Jordan,Asia,5083000,0.14
+Georgia,Asia,4968000,0.13
+Kyrgyzstan,Asia,4699000,0.13
+Turkmenistan,Asia,4459000,0.12
+Singapore,Asia,3567000,0.1
+Armenia,Asia,3520000,0.1
+Lebanon,Asia,3282000,0.09
+Palestine,Asia,3101000,0.08
+Mongolia,Asia,2662000,0.07
+Oman,Asia,2542000,0.07
+United Arab Emirates,Asia,2441000,0.07
+Bhutan,Asia,2124000,0.06
+Kuwait,Asia,1972000,0.05
+East Timor,Asia,885000,0.02
+Cyprus,Asia,754700,0.02
+Bahrain,Asia,617000,0.02
+Qatar,Asia,599000,0.02
+Macao,Asia,473000,0.01
+Brunei,Asia,328000,0.01
+Maldives,Asia,286000,0.01
+Russian Federation,Europe,146934000,20.13
+Germany,Europe,82164700,11.25
+United Kingdom,Europe,59623400,8.17
+France,Europe,59225700,8.11
+Italy,Europe,57680000,7.9
+Ukraine,Europe,50456000,6.91
+Spain,Europe,39441700,5.4
+Poland,Europe,38653600,5.29
+Romania,Europe,22455500,3.08
+Netherlands,Europe,15864000,2.17
+Yugoslavia,Europe,10640000,1.46
+Greece,Europe,10545700,1.44
+Czech Republic,Europe,10278100,1.41
+Belgium,Europe,10239000,1.4
+Belarus,Europe,10236000,1.4
+Hungary,Europe,10043200,1.38
+Portugal,Europe,9997600,1.37
+Sweden,Europe,8861400,1.21
+Bulgaria,Europe,8190900,1.12
+Austria,Europe,8091800,1.11
+Switzerland,Europe,7160400,0.98
+Slovakia,Europe,5398700,0.74
+Denmark,Europe,5330000,0.73
+Finland,Europe,5171300,0.71
+Norway,Europe,4478500,0.61
+Croatia,Europe,4473000,0.61
+Moldova,Europe,4380000,0.6
+Bosnia and Herzegovina,Europe,3972000,0.54
+Ireland,Europe,3775100,0.52
+Lithuania,Europe,3698500,0.51
+Albania,Europe,3401200,0.47
+Latvia,Europe,2424200,0.33
+Macedonia,Europe,2024000,0.28
+Slovenia,Europe,1987800,0.27
+Estonia,Europe,1439200,0.2
+Luxembourg,Europe,435700,0.06
+Malta,Europe,380200,0.05
+Iceland,Europe,279000,0.04
+Andorra,Europe,78000,0.01
+Faroe Islands,Europe,43000,0.01
+Monaco,Europe,34000,0.0
+Liechtenstein,Europe,32300,0.0
+San Marino,Europe,27000,0.0
+Gibraltar,Europe,25000,0.0
+Svalbard and Jan Mayen,Europe,3200,0.0
+Holy See (Vatican City State),Europe,1000,0.0
+United States,North America,278357000,57.63
+Mexico,North America,98881000,20.47
+Canada,North America,31147000,6.45
+Guatemala,North America,11385000,2.36
+Cuba,North America,11201000,2.32
+Dominican Republic,North America,8495000,1.76
+Haiti,North America,8222000,1.7
+Honduras,North America,6485000,1.34
+El Salvador,North America,6276000,1.3
+Nicaragua,North America,5074000,1.05
+Costa Rica,North America,4023000,0.83
+Puerto Rico,North America,3869000,0.8
+Panama,North America,2856000,0.59
+Jamaica,North America,2583000,0.53
+Trinidad and Tobago,North America,1295000,0.27
+Guadeloupe,North America,456000,0.09
+Martinique,North America,395000,0.08
+Bahamas,North America,307000,0.06
+Barbados,North America,270000,0.06
+Belize,North America,241000,0.05
+Netherlands Antilles,North America,217000,0.04
+Saint Lucia,North America,154000,0.03
+Saint Vincent and the Grenadines,North America,114000,0.02
+Aruba,North America,103000,0.02
+Grenada,North America,94000,0.02
+"Virgin Islands, U.S.",North America,93000,0.02
+Dominica,North America,71000,0.01
+Antigua and Barbuda,North America,68000,0.01
+Bermuda,North America,65000,0.01
+Greenland,North America,56000,0.01
+Cayman Islands,North America,38000,0.01
+Saint Kitts and Nevis,North America,38000,0.01
+"Virgin Islands, British",North America,21000,0.0
+Turks and Caicos Islands,North America,17000,0.0
+Montserrat,North America,11000,0.0
+Anguilla,North America,8000,0.0
+Saint Pierre and Miquelon,North America,7000,0.0
+Australia,Oceania,18886000,62.12
+Papua New Guinea,Oceania,4807000,15.81
+New Zealand,Oceania,3862000,12.7
+Fiji Islands,Oceania,817000,2.69
+Solomon Islands,Oceania,444000,1.46
+French Polynesia,Oceania,235000,0.77
+New Caledonia,Oceania,214000,0.7
+Vanuatu,Oceania,190000,0.62
+Samoa,Oceania,180000,0.59
+Guam,Oceania,168000,0.55
+"Micronesia, Federated States of",Oceania,119000,0.39
+Tonga,Oceania,99000,0.33
+Kiribati,Oceania,83000,0.27
+Northern Mariana Islands,Oceania,78000,0.26
+American Samoa,Oceania,68000,0.22
+Marshall Islands,Oceania,64000,0.21
+Cook Islands,Oceania,20000,0.07
+Palau,Oceania,19000,0.06
+Wallis and Futuna,Oceania,15000,0.05
+Nauru,Oceania,12000,0.04
+Tuvalu,Oceania,12000,0.04
+Christmas Island,Oceania,2500,0.01
+Norfolk Island,Oceania,2000,0.01
+Niue,Oceania,2000,0.01
+Tokelau,Oceania,2000,0.01
+Cocos (Keeling) Islands,Oceania,600,0.0
+Pitcairn,Oceania,50,0.0
+United States Minor Outlying Islands,Oceania,0,0.0
+Brazil,South America,170115000,49.2
+Colombia,South America,42321000,12.24
+Argentina,South America,37032000,10.71
+Peru,South America,25662000,7.42
+Venezuela,South America,24170000,6.99
+Chile,South America,15211000,4.4
+Ecuador,South America,12646000,3.66
+Bolivia,South America,8329000,2.41
+Paraguay,South America,5496000,1.59
+Uruguay,South America,3337000,0.97
+Guyana,South America,861000,0.25
+Suriname,South America,417000,0.12
+French Guiana,South America,181000,0.05
+Falkland Islands,South America,2000,0.0

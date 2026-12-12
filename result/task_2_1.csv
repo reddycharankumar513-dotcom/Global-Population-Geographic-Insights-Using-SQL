@@ -1,0 +1,4080 @@
+﻿CityID,City,Country
+3,Herat,Afghanistan
+1,Kabul,Afghanistan
+4,Mazar-e-Sharif,Afghanistan
+2,Qandahar,Afghanistan
+34,Tirana,Albania
+35,Alger,Algeria
+38,Annaba,Algeria
+39,Batna,Algeria
+43,Biskra,Algeria
+44,Blida (el-Boulaida),Algeria
+49,Béchar,Algeria
+45,Béjaïa,Algeria
+37,Constantine,Algeria
+51,Ech-Chleff (el-Asnam),Algeria
+52,Ghardaïa,Algeria
+46,Mostaganem,Algeria
+36,Oran,Algeria
+41,Sidi Bel Abbès,Algeria
+42,Skikda,Algeria
+40,Sétif,Algeria
+50,Tiaret,Algeria
+48,Tlemcen (Tilimsen),Algeria
+47,Tébessa,Algeria
+54,Fagatogo,American Samoa
+53,Tafuna,American Samoa
+55,Andorra la Vella,Andorra
+59,Benguela,Angola
+57,Huambo,Angola
+58,Lobito,Angola
+56,Luanda,Angola
+60,Namibe,Angola
+61,South Hill,Anguilla
+62,The Valley,Anguilla
+63,Saint John´s,Antigua and Barbuda
+75,Almirante Brown,Argentina
+85,Avellaneda,Argentina
+96,Bahía Blanca,Argentina
+93,Berazategui,Argentina
+69,Buenos Aires,Argentina
+115,Comodoro Rivadavia,Argentina
+120,Concordia,Argentina
+94,Corrientes,Argentina
+71,Córdoba,Argentina
+119,Escobar,Argentina
+97,Esteban Echeverría,Argentina
+123,Ezeiza,Argentina
+88,Florencio Varela,Argentina
+110,Formosa,Argentina
+81,General San Martín,Argentina
+101,Godoy Cruz,Argentina
+103,Guaymallén,Argentina
+106,Hurlingham,Argentina
+108,Ituzaingó,Argentina
+99,José C. Paz,Argentina
+70,La Matanza,Argentina
+76,La Plata,Argentina
+112,La Rioja,Argentina
+79,Lanús,Argentina
+111,Las Heras,Argentina
+73,Lomas de Zamora,Argentina
+91,Malvinas Argentinas,Argentina
+77,Mar del Plata,Argentina
+116,Mendoza,Argentina
+80,Merlo,Argentina
+83,Moreno,Argentina
+87,Morón,Argentina
+107,Neuquén,Argentina
+100,Paraná,Argentina
+121,Pilar,Argentina
+102,Posadas,Argentina
+74,Quilmes,Argentina
+98,Resistencia,Argentina
+72,Rosario,Argentina
+114,Río Cuarto,Argentina
+82,Salta,Argentina
+109,San Fernando,Argentina
+113,San Fernando del Valle de Cata,Argentina
+89,San Isidro,Argentina
+118,San Juan,Argentina
+122,San Luis,Argentina
+95,San Miguel,Argentina
+78,San Miguel de Tucumán,Argentina
+117,San Nicolás de los Arroyos,Argentina
+124,San Rafael,Argentina
+105,San Salvador de Jujuy,Argentina
+84,Santa Fé,Argentina
+104,Santiago del Estero,Argentina
+125,Tandil,Argentina
+90,Tigre,Argentina
+86,Tres de Febrero,Argentina
+92,Vicente López,Argentina
+127,Gjumri,Armenia
+128,Vanadzor,Armenia
+126,Yerevan,Armenia
+129,Oranjestad,Aruba
+134,Adelaide,Australia
+132,Brisbane,Australia
+143,Cairns,Australia
+135,Canberra,Australia
+138,Central Coast,Australia
+141,Geelong,Australia
+136,Gold Coast,Australia
+140,Hobart,Australia
+131,Melbourne,Australia
+137,Newcastle,Australia
+133,Perth,Australia
+130,Sydney,Australia
+142,Townsville,Australia
+139,Wollongong,Australia
+1524,Graz,Austria
+1527,Innsbruck,Austria
+1528,Klagenfurt,Austria
+1525,Linz,Austria
+1526,Salzburg,Austria
+1523,Wien,Austria
+144,Bakı,Azerbaijan
+145,Gəncə,Azerbaijan
+147,Mingəçevir,Azerbaijan
+146,Sumqayıt,Azerbaijan
+148,Nassau,Bahamas
+149,al-Manama,Bahrain
+157,Barisal,Bangladesh
+163,Bogra,Bangladesh
+165,Brahmanbaria,Bangladesh
+151,Chittagong,Bangladesh
+160,Comilla,Bangladesh
+150,Dhaka,Bangladesh
+162,Dinajpur,Bangladesh
+173,Gazipur,Bangladesh
+167,Jamalpur,Bangladesh
+159,Jessore,Bangladesh
+152,Khulna,Bangladesh
+156,Mymensingh,Bangladesh
+169,Naogaon,Bangladesh
+154,Narayanganj,Bangladesh
+171,Narsinghdi,Bangladesh
+161,Nawabganj,Bangladesh
+168,Pabna,Bangladesh
+153,Rajshahi,Bangladesh
+155,Rangpur,Bangladesh
+172,Saidpur,Bangladesh
+170,Sirajganj,Bangladesh
+164,Sylhet,Bangladesh
+166,Tangail,Bangladesh
+158,Tungi,Bangladesh
+174,Bridgetown,Barbados
+3527,Baranovitši,Belarus
+3526,Bobruisk,Belarus
+3528,Borisov,Belarus
+3525,Brest,Belarus
+3521,Gomel,Belarus
+3524,Grodno,Belarus
+3533,Lida,Belarus
+3520,Minsk,Belarus
+3522,Mogiljov,Belarus
+3535,Molodetšno,Belarus
+3531,Mozyr,Belarus
+3532,Novopolotsk,Belarus
+3530,Orša,Belarus
+3529,Pinsk,Belarus
+3534,Soligorsk,Belarus
+3523,Vitebsk,Belarus
+175,Antwerpen,Belgium
+180,Brugge,Belgium
+179,Bruxelles [Brussel],Belgium
+177,Charleroi,Belgium
+176,Gent,Belgium
+178,Liège,Belgium
+183,Mons,Belgium
+182,Namur,Belgium
+181,Schaerbeek,Belgium
+184,Belize City,Belize
+185,Belmopan,Belize
+186,Cotonou,Benin
+188,Djougou,Benin
+189,Parakou,Benin
+187,Porto-Novo,Benin
+191,Hamilton,Bermuda
+190,Saint George,Bermuda
+192,Thimphu,Bhutan
+196,Cochabamba,Bolivia
+195,El Alto,Bolivia
+194,La Paz,Bolivia
+197,Oruro,Bolivia
+199,Potosí,Bolivia
+193,Santa Cruz de la Sierra,Bolivia
+198,Sucre,Bolivia
+200,Tarija,Bolivia
+202,Banja Luka,Bosnia and Herzegovina
+201,Sarajevo,Bosnia and Herzegovina
+203,Zenica,Bosnia and Herzegovina
+205,Francistown,Botswana
+204,Gaborone,Botswana
+395,Abaetetuba,Brazil
+369,Alagoinhas,Brazil
+327,Alvorada,Brazil
+326,Americana,Brazil
+248,Ananindeua,Brazil
+431,Angra dos Reis,Brazil
+273,Anápolis,Brazil
+258,Aparecida de Goiânia,Brazil
+409,Apucarana,Brazil
+242,Aracaju,Brazil
+425,Araguari,Brazil
+390,Araguaína,Brazil
+324,Arapiraca,Brazil
+328,Araraquara,Brazil
+418,Araras,Brazil
+333,Araçatuba,Brazil
+420,Atibaia,Brazil
+441,Bacabal,Brazil
+382,Bagé,Brazil
+394,Barbacena,Brazil
+334,Barra Mansa,Brazil
+452,Barra do Piraí,Brazil
+367,Barreiras,Brazil
+410,Barretos,Brazil
+305,Barueri,Brazil
+263,Bauru,Brazil
+246,Belford Roxo,Brazil
+209,Belo Horizonte,Brazil
+216,Belém,Brazil
+453,Bento Gonçalves,Brazil
+266,Betim,Brazil
+438,Birigui,Brazil
+287,Blumenau,Brazil
+338,Boa Vista,Brazil
+405,Botucatu,Brazil
+388,Bragança Paulista,Brazil
+211,Brasília,Brazil
+384,Cabo Frio,Brazil
+350,Cabo de Santo Agostinho,Brazil
+412,Cachoeirinha,Brazil
+347,Cachoeiro de Itapemirim,Brazil
+387,Camaragibe,Brazil
+351,Camaçari,Brazil
+442,Cametá,Brazil
+253,Campina Grande,Brazil
+219,Campinas,Brazil
+229,Campo Grande,Brazil
+447,Campo Largo,Brazil
+249,Campos dos Goytacazes,Brazil
+268,Canoas,Brazil
+251,Carapicuíba,Brazil
+260,Cariacica,Brazil
+288,Caruaru,Brazil
+294,Cascavel,Brazil
+368,Castanhal,Brazil
+403,Catanduva,Brazil
+292,Caucaia,Brazil
+360,Caxias,Brazil
+255,Caxias do Sul,Brazil
+354,Chapecó,Brazil
+413,Codó,Brazil
+406,Colatina,Brazil
+325,Colombo,Brazil
+429,Conselheiro Lafaiete,Brazil
+233,Contagem,Brazil
+437,Coronel Fabriciano,Brazil
+450,Corumbá,Brazil
+355,Cotia,Brazil
+423,Crato,Brazil
+337,Criciúma,Brazil
+415,Cubatão,Brazil
+240,Cuiabá,Brazil
+212,Curitiba,Brazil
+257,Diadema,Brazil
+319,Divinópolis,Brazil
+340,Dourados,Brazil
+224,Duque de Caxias,Brazil
+301,Embu,Brazil
+432,Eunápolis,Brazil
+236,Feira de Santana,Brazil
+357,Ferraz de Vasconcelos,Brazil
+274,Florianópolis,Brazil
+210,Fortaleza,Brazil
+280,Foz do Iguaçu,Brazil
+269,Franca,Brazil
+381,Francisco Morato,Brazil
+398,Franco da Rocha,Brazil
+391,Garanhuns,Brazil
+218,Goiânia,Brazil
+297,Governador Valadares,Brazil
+300,Gravataí,Brazil
+344,Guarapuava,Brazil
+411,Guaratinguetá,Brazil
+295,Guarujá,Brazil
+217,Guarulhos,Brazil
+443,Guaíba,Brazil
+359,Hortolândia,Brazil
+373,Ibirité,Brazil
+282,Ilhéus,Brazil
+299,Imperatriz,Brazil
+358,Indaiatuba,Brazil
+307,Ipatinga,Brazil
+416,Itabira,Brazil
+329,Itaboraí,Brazil
+322,Itabuna,Brazil
+417,Itaituba,Brazil
+353,Itajaí,Brazil
+370,Itapecerica da Serra,Brazil
+385,Itapetininga,Brazil
+349,Itapevi,Brazil
+276,Itaquaquecetuba,Brazil
+362,Itu,Brazil
+449,Ituiutaba,Brazil
+232,Jaboatão dos Guararapes,Brazil
+332,Jacareí,Brazil
+436,Jacobina,Brazil
+414,Jaraguá do Sul,Brazil
+396,Jaú,Brazil
+323,Jequié,Brazil
+440,Ji-Paraná,Brazil
+245,Joinville,Brazil
+231,João Pessoa,Brazil
+308,Juazeiro,Brazil
+309,Juazeiro do Norte,Brazil
+241,Juiz de Fora,Brazil
+267,Jundíaí,Brazil
+356,Lages,Brazil
+397,Lauro de Freitas,Brazil
+286,Limeira,Brazil
+408,Linhares,Brazil
+244,Londrina,Brazil
+375,Luziânia,Brazil
+281,Macapá,Brazil
+376,Macaé,Brazil
+223,Maceió,Brazil
+312,Magé,Brazil
+215,Manaus,Brazil
+336,Marabá,Brazil
+343,Maracanaú,Brazil
+271,Maringá,Brazil
+315,Marília,Brazil
+250,Mauá,Brazil
+256,Moji das Cruzes,Brazil
+378,Moji-Guaçu,Brazil
+272,Montes Claros,Brazil
+302,Mossoró,Brazil
+227,Natal,Brazil
+348,Nilópolis,Brazil
+239,Niterói,Brazil
+363,Nossa Senhora do Socorro,Brazil
+331,Nova Friburgo,Brazil
+221,Nova Iguaçu,Brazil
+291,Novo Hamburgo,Brazil
+252,Olinda,Brazil
+228,Osasco,Brazil
+434,Ourinhos,Brazil
+451,Palhoça,Brazil
+379,Palmas,Brazil
+372,Paranaguá,Brazil
+435,Parnamirim,Brazil
+364,Parnaíba,Brazil
+339,Passo Fundo,Brazil
+424,Passos,Brazil
+448,Patos,Brazil
+386,Patos de Minas,Brazil
+285,Paulista,Brazil
+430,Paulo Afonso,Brazil
+262,Pelotas,Brazil
+304,Petrolina,Brazil
+275,Petrópolis,Brazil
+380,Pindamonhangaba,Brazil
+427,Pinhais,Brazil
+259,Piracicaba,Brazil
+278,Ponta Grossa,Brazil
+214,Porto Alegre,Brazil
+264,Porto Velho,Brazil
+421,Pouso Alegre,Brazil
+454,Poá,Brazil
+365,Poços de Caldas,Brazil
+335,Praia Grande,Brazil
+318,Presidente Prudente,Brazil
+389,Queimados,Brazil
+213,Recife,Brazil
+419,Resende,Brazil
+401,Ribeirão Pires,Brazil
+237,Ribeirão Preto,Brazil
+296,Ribeirão das Neves,Brazil
+279,Rio Branco,Brazil
+342,Rio Claro,Brazil
+321,Rio Grande,Brazil
+404,Rio Verde,Brazil
+207,Rio de Janeiro,Brazil
+345,Rondonópolis,Brazil
+402,Sabará,Brazil
+433,Salto,Brazil
+208,Salvador,Brazil
+330,Santa Bárbara d´Oeste,Brazil
+407,Santa Cruz do Sul,Brazil
+341,Santa Luzia,Brazil
+293,Santa Maria,Brazil
+393,Santa Rita,Brazil
+445,Santana do Livramento,Brazil
+289,Santarém,Brazil
+230,Santo André,Brazil
+247,Santos,Brazil
+383,Sapucaia do Sul,Brazil
+265,Serra,Brazil
+428,Sertãozinho,Brazil
+320,Sete Lagoas,Brazil
+352,Sobral,Brazil
+238,Sorocaba,Brazil
+317,Sumaré,Brazil
+313,Suzano,Brazil
+225,São Bernardo do Campo,Brazil
+361,São Caetano do Sul,Brazil
+316,São Carlos,Brazil
+220,São Gonçalo,Brazil
+346,São José,Brazil
+426,São José de Ribamar,Brazil
+254,São José do Rio Preto,Brazil
+234,São José dos Campos,Brazil
+311,São José dos Pinhais,Brazil
+243,São João de Meriti,Brazil
+314,São Leopoldo,Brazil
+444,São Lourenço da Mata,Brazil
+222,São Luís,Brazil
+206,São Paulo,Brazil
+270,São Vicente,Brazil
+310,Taboão da Serra,Brazil
+439,Tatuí,Brazil
+298,Taubaté,Brazil
+399,Teixeira de Freitas,Brazil
+226,Teresina,Brazil
+366,Teresópolis,Brazil
+377,Teófilo Otoni,Brazil
+374,Timon,Brazil
+422,Toledo,Brazil
+284,Uberaba,Brazil
+235,Uberlândia,Brazil
+371,Uruguaiana,Brazil
+400,Varginha,Brazil
+306,Viamão,Brazil
+261,Vila Velha,Brazil
+277,Vitória,Brazil
+283,Vitória da Conquista,Brazil
+392,Vitória de Santo Antão,Brazil
+290,Volta Redonda,Brazil
+446,Votorantim,Brazil
+303,Várzea Grande,Brazil
+455,Águas Lindas de Goiás,Brazil
+538,Bandar Seri Begawan,Brunei
+542,Burgas,Bulgaria
+547,Dobric,Bulgaria
+545,Pleven,Bulgaria
+540,Plovdiv,Bulgaria
+543,Ruse,Bulgaria
+546,Sliven,Bulgaria
+539,Sofija,Bulgaria
+544,Stara Zagora,Bulgaria
+541,Varna,Bulgaria
+548,Šumen,Bulgaria
+550,Bobo-Dioulasso,Burkina Faso
+551,Koudougou,Burkina Faso
+549,Ouagadougou,Burkina Faso
+552,Bujumbura,Burundi
+1801,Battambang,Cambodia
+1800,Phnom Penh,Cambodia
+1802,Siem Reap,Cambodia
+1808,Bafoussam,Cameroon
+1807,Bamenda,Cameroon
+1803,Douala,Cameroon
+1805,Garoua,Cameroon
+1806,Maroua,Cameroon
+1809,Nkongsamba,Cameroon
+1804,Yaoundé,Cameroon
+1849,Abbotsford,Canada
+1858,Barrie,Canada
+1825,Brampton,Canada
+1836,Burlington,Canada
+1831,Burnaby,Canada
+1811,Calgary,Canada
+1847,Cambridge,Canada
+1844,Cape Breton,Canada
+1852,Coquitlam,Canada
+1855,Delta,Canada
+1845,East York,Canada
+1815,Edmonton,Canada
+1819,Etobicoke,Canada
+1854,Gatineau,Canada
+1848,Gloucester,Canada
+1850,Guelph,Canada
+1846,Halifax,Canada
+1821,Hamilton,Canada
+1857,Kelowna,Canada
+1828,Kitchener,Canada
+1823,Laval,Canada
+1820,London,Canada
+1840,Longueuil,Canada
+1829,Markham,Canada
+1816,Mississauga,Canada
+1810,Montréal,Canada
+1843,Nepean,Canada
+1813,North York,Canada
+1838,Oakville,Canada
+1837,Oshawa,Canada
+1822,Ottawa,Canada
+1832,Québec,Canada
+1830,Regina,Canada
+1834,Richmond,Canada
+1841,Richmond Hill,Canada
+1853,Saanich,Canada
+1839,Saint Catharines,Canada
+1851,Saint John´s,Canada
+1827,Saskatoon,Canada
+1817,Scarborough,Canada
+1856,Sudbury,Canada
+1824,Surrey,Canada
+1842,Thunder Bay,Canada
+1812,Toronto,Canada
+1818,Vancouver,Canada
+1835,Vaughan,Canada
+1826,Windsor,Canada
+1814,Winnipeg,Canada
+1833,York,Canada
+1859,Praia,Cape Verde
+553,George Town,Cayman Islands
+1889,Bangui,Central African Republic
+3338,Moundou,Chad
+3337,N´Djaména,Chad
+559,Antofagasta,Chile
+564,Arica,Chile
+573,Calama,Chile
+566,Chillán,Chile
+562,Concepción,Chile
+576,Copiapó,Chile
+570,Coquimbo,Chile
+580,Coronel,Chile
+578,Curicó,Chile
+567,Iquique,Chile
+572,La Serena,Chile
+568,Los Angeles,Chile
+582,Melipilla,Chile
+571,Osorno,Chile
+579,Ovalle,Chile
+555,Puente Alto,Chile
+569,Puerto Montt,Chile
+575,Punta Arenas,Chile
+577,Quilpué,Chile
+563,Rancagua,Chile
+560,San Bernardo,Chile
+581,San Pedro de la Paz,Chile
+554,Santiago de Chile,Chile
+565,Talca,Chile
+558,Talcahuano,Chile
+561,Temuco,Chile
+574,Valdivia,Chile
+557,Valparaíso,Chile
+556,Viña del Mar,Chile
+2069,Acheng,China
+1941,Amoy [Xiamen],China
+2155,Anda,China
+2147,Ankang,China
+2031,Anqing,China
+1918,Anshan,China
+2106,Anshun,China
+1967,Anyang,China
+2116,Aqsu,China
+2050,Baicheng,China
+2064,Baiyin,China
+1955,Baoding,China
+1996,Baoji,China
+1925,Baotou,China
+2203,Beihai,China
+2073,Beipiao,China
+2065,Bei´an,China
+1961,Bengbu,China
+1933,Benxi,China
+2161,Binzhou,China
+2241,Bose,China
+2216,Bozhou,China
+2037,Cangzhou,China
+1900,Changchun,China
+2009,Changde,China
+2167,Changji,China
+1910,Changsha,China
+2090,Changshu,China
+2000,Changzhi,China
+1947,Changzhou,China
+2183,Chaohu,China
+2047,Chaoyang,China
+2002,Chaozhou,China
+2034,Chengde,China
+1898,Chengdu,China
+2111,Chenzhou,China
+1992,Chifeng,China
+1892,Chongqing,China
+2180,Chuzhou,China
+2214,Cixi,China
+2154,Dali,China
+1902,Dalian,China
+1949,Dandong,China
+2222,Danjiangkou,China
+2110,Danyang,China
+1939,Daqing,China
+1931,Datong,China
+2082,Daxian,China
+2150,Da´an,China
+2088,Deyang,China
+2070,Dezhou,China
+2077,Dongtai,China
+2004,Dongwan,China
+2013,Dongying,China
+2185,Dujiangyan,China
+2040,Dunhua,China
+2164,Duyun,China
+2239,Emeishan,China
+2240,Enshi,China
+2080,Ezhou,China
+2074,Fengcheng,China
+2006,Foshan,China
+2223,Fujin,China
+2107,Fuling,China
+2232,Fuqing,China
+1919,Fushun,China
+1940,Fuxin,China
+2097,Fuyang,China
+2075,Fuyu,China
+1912,Fuzhou,China
+2218,Fu´an,China
+2048,Ganzhou,China
+2054,Gejiu,China
+2100,Ghulja,China
+2045,Gongziling,China
+2225,Guangshui,China
+2089,Guangyuan,China
+2200,Guigang,China
+1983,Guilin,China
+1914,Guiyang,China
+2062,Haicheng,China
+1959,Haikou,China
+2092,Hailar,China
+2160,Hailun,China
+2230,Haining,China
+2121,Hami,China
+1928,Handan,China
+1905,Hangzhou,China
+2109,Hanzhong,China
+1895,Harbin,China
+2056,Hebi,China
+1916,Hefei,China
+1950,Hegang,China
+2221,Hengshui,China
+1954,Hengyang,China
+2190,Heyuan,China
+2081,Heze,China
+1927,Hohhot,China
+2079,Honghu,China
+2196,Hongjiang,China
+2103,Huadian,China
+1981,Huaibei,China
+2178,Huaihua,China
+1937,Huainan,China
+2039,Huaiyin,China
+2171,Huai´an,China
+2226,Huangshan,China
+1958,Huangshi,China
+2252,Huangyan,China
+2250,Huaying,China
+2122,Huizhou,China
+1956,Hunjiang,China
+2049,Huzhou,China
+1952,Jiamusi,China
+2042,Jiangmen,China
+2055,Jiangyin,China
+2104,Jiangyou,China
+2101,Jiaohe,China
+2188,Jiaonan,China
+2131,Jiaozhou,China
+1972,Jiaozuo,China
+2057,Jiaxing,China
+2234,Jieyang,China
+1923,Jilin,China
+1904,Jinan,China
+2217,Jinchang,China
+2156,Jincheng,China
+2016,Jingdezhen,China
+2143,Jinhua,China
+2021,Jining,China
+2117,Jining,China
+2123,Jinmen,China
+1987,Jinxi,China
+1944,Jinzhou,China
+2238,Jinzhou,China
+2012,Jiujiang,China
+2094,Jiutai,China
+1938,Jixi,China
+2137,Ji´an,China
+2249,Junan,China
+1951,Kaifeng,China
+2201,Kaili,China
+2181,Kaiyuan,China
+2243,Kaiyuan,China
+1897,Kanton [Guangzhou],China
+2126,Korla,China
+1909,Kunming,China
+2229,Kunshan,China
+2194,Kuytun,China
+2033,Laiwu,China
+2152,Laiyang,China
+2067,Laizhou,China
+2139,Langfang,China
+1913,Lanzhou,China
+2184,Laohekou,China
+2172,Leiyang,China
+2151,Lengshuijiang,China
+1995,Leshan,China
+2192,Lhasa,China
+2130,Liangcheng,China
+2193,Lianyuan,China
+1989,Lianyungang,China
+2061,Liaocheng,China
+1953,Liaoyang,China
+1988,Liaoyuan,China
+2211,Liling,China
+2187,Linchuan,China
+2083,Linfen,China
+2246,Linhai,China
+2162,Linhe,China
+2182,Linqing,China
+1997,Linyi,China
+1984,Liupanshui,China
+1942,Liuzhou,China
+2144,Liu´an,China
+2208,Liyang,China
+2149,Longjing,China
+2138,Longkou,China
+2157,Longyan,China
+2175,Loudi,China
+2179,Luohe,China
+1934,Luoyang,China
+2024,Luzhou,China
+2191,Manzhouli,China
+2098,Maoming,China
+2005,Ma´anshan,China
+2059,Meihekou,China
+2168,Meixian,China
+2023,Mianyang,China
+2165,Mishan,China
+1945,Mudanjiang,China
+1911,Nanchang,China
+2093,Nanchong,China
+1899,Nanking [Nanjing],China
+1920,Nanning,China
+2071,Nanping,China
+1994,Nantong,China
+2036,Nanyang,China
+2027,Neijiang,China
+1915,Ningbo,China
+1985,Panjin,China
+1968,Panzhihua,China
+1891,Peking,China
+1969,Pingdingshan,China
+2136,Pingdu,China
+2231,Pingliang,China
+1965,Pingxiang,China
+2251,Pingyi,China
+2195,Puqi,China
+2245,Putian,China
+2102,Puyang,China
+2068,Qaramay,China
+2105,Qashqar,China
+2063,Qianjiang,China
+2177,Qidong,China
+1903,Qingdao,China
+2115,Qingyuan,China
+2176,Qingzhou,China
+1982,Qinhuangdao,China
+2197,Qinzhou,China
+1922,Qiqihar,China
+2053,Qitaihe,China
+2086,Quanzhou,China
+2099,Qujing,China
+2205,Quzhou,China
+2198,Renqiu,China
+2087,Rizhao,China
+2128,Rui´an,China
+2189,Sanmenxia,China
+2124,Sanming,China
+2224,Sanya,China
+1890,Shanghai,China
+2113,Shangqiu,China
+2166,Shangrao,China
+2051,Shangzi,China
+1943,Shantou,China
+2213,Shanwei,China
+1993,Shaoguan,China
+2248,Shaowu,China
+2096,Shaoxing,China
+2032,Shaoyang,China
+2014,Shashi,China
+1896,Shenyang,China
+1926,Shenzhen,China
+2010,Shihezi,China
+1907,Shijiazhuang,China
+2220,Shishou,China
+2019,Shiyan,China
+2026,Shizuishan,China
+2145,Shuangcheng,China
+1976,Shuangyashan,China
+1999,Siping,China
+2044,Suihua,China
+2141,Suining,China
+2146,Suizhou,China
+2219,Suqian,China
+1935,Suzhou,China
+2133,Suzhou,China
+1908,Taiyuan,China
+2132,Taizhou,China
+1991,Tai´an,China
+1924,Tangshan,China
+2135,Taonan,China
+2001,Tengzhou,China
+1893,Tianjin,China
+2084,Tianmen,China
+2035,Tianshui,China
+2170,Tiefa,China
+2020,Tieli,China
+2029,Tieling,China
+2236,Tong Xian,China
+2017,Tongchuan,China
+1998,Tonghua,China
+2028,Tongliao,China
+2043,Tongling,China
+2244,Tumen,China
+2125,Ulanhot,China
+1917,Urumtši [Ürümqi],China
+2030,Wafangdian,China
+2127,Wanxian,China
+1963,Weifang,China
+2174,Weihai,China
+2148,Weinan,China
+2159,Wendeng,China
+1973,Wenzhou,China
+2022,Wuhai,China
+1894,Wuhan,China
+1964,Wuhu,China
+2163,Wuwei,China
+1929,Wuxi,China
+2058,Wuzhou,China
+1970,Xiangfan,China
+1962,Xiangtan,China
+2153,Xianning,China
+2046,Xiantao,China
+1990,Xianyang,China
+2112,Xiaogan,China
+2118,Xiaoshan,China
+2158,Xichang,China
+2247,Xilin Hot,China
+2227,Xingcheng,China
+2120,Xinghua,China
+2008,Xingtai,China
+1936,Xining,China
+2015,Xintai,China
+1957,Xinxiang,China
+2076,Xinyang,China
+2108,Xinyu,China
+2233,Xinzhou,China
+1901,Xi´an,China
+2204,Xuangzhou,China
+2060,Xuchang,China
+1930,Xuzhou,China
+1978,Yakeshi,China
+2011,Yancheng,China
+2052,Yangjiang,China
+1986,Yangquan,China
+2003,Yangzhou,China
+2041,Yanji,China
+1960,Yantai,China
+2202,Yan´an,China
+2237,Ya´an,China
+2038,Yibin,China
+1979,Yichang,China
+1932,Yichun,China
+2134,Yichun,China
+1946,Yinchuan,China
+1966,Yingkou,China
+2066,Yixing,China
+2085,Yiyang,China
+2209,Yizheng,China
+2206,Yong´an,China
+2215,Yuanjiang,China
+2078,Yuci,China
+2007,Yueyang,China
+2142,Yulin,China
+2210,Yumen,China
+2212,Yuncheng,China
+2169,Yushu,China
+2199,Yuyao,China
+2242,Yuzhou,China
+2173,Zalantun,China
+2119,Zaoyang,China
+1977,Zaozhuang,China
+2235,Zhangjiagang,China
+1948,Zhangjiakou,China
+1974,Zhangjiang,China
+2091,Zhangzhou,China
+2095,Zhaodong,China
+2072,Zhaoqing,China
+1906,Zhengzhou,China
+1980,Zhenjiang,China
+2018,Zhongshan,China
+2140,Zhoukou,China
+2129,Zhoushan,China
+2228,Zhucheng,China
+2114,Zhuhai,China
+2186,Zhumadian,China
+1971,Zhuzhou,China
+1921,Zibo,China
+1975,Zigong,China
+2207,Zixing,China
+2025,Zunyi,China
+1791,Flying Fish Cove,Christmas Island
+2316,Bantam,Cocos (Keeling) Islands
+2317,West Island,Cocos (Keeling) Islands
+2272,Armenia,Colombia
+2283,Barrancabermeja,Colombia
+2260,Barranquilla,Colombia
+2268,Bello,Colombia
+2263,Bucaramanga,Colombia
+2279,Buenaventura,Colombia
+2289,Buga,Colombia
+2258,Cali,Colombia
+2261,Cartagena,Colombia
+2287,Cartago,Colombia
+2262,Cúcuta,Colombia
+2284,Dos Quebradas,Colombia
+2286,Envigado,Colombia
+2291,Florencia,Colombia
+2280,Floridablanca,Colombia
+2288,Girardot,Colombia
+2294,Giron,Colombia
+2264,Ibagué,Colombia
+2277,Itagüí,Colombia
+2292,Maicao,Colombia
+2267,Manizales,Colombia
+2259,Medellín,Colombia
+2276,Montería,Colombia
+2270,Neiva,Colombia
+2278,Palmira,Colombia
+2269,Pasto,Colombia
+2265,Pereira,Colombia
+2282,Popayán,Colombia
+2266,Santa Marta,Colombia
+2257,Santafé de Bogotá,Colombia
+2281,Sincelejo,Colombia
+2274,Soacha,Colombia
+2293,Sogamoso,Colombia
+2271,Soledad,Colombia
+2285,Tuluá,Colombia
+2290,Tunja,Colombia
+2275,Valledupar,Colombia
+2273,Villavicencio,Colombia
+2295,Moroni,Comoros
+2296,Brazzaville,Congo
+2297,Pointe-Noire,Congo
+2311,Boma,"Congo, The Democratic Republic of the"
+2305,Bukavu,"Congo, The Democratic Republic of the"
+2313,Butembo,"Congo, The Democratic Republic of the"
+2314,Goma,"Congo, The Democratic Republic of the"
+2315,Kalemie,"Congo, The Democratic Republic of the"
+2303,Kananga,"Congo, The Democratic Republic of the"
+2306,Kikwit,"Congo, The Democratic Republic of the"
+2298,Kinshasa,"Congo, The Democratic Republic of the"
+2302,Kisangani,"Congo, The Democratic Republic of the"
+2301,Kolwezi,"Congo, The Democratic Republic of the"
+2304,Likasi,"Congo, The Democratic Republic of the"
+2299,Lubumbashi,"Congo, The Democratic Republic of the"
+2308,Matadi,"Congo, The Democratic Republic of the"
+2309,Mbandaka,"Congo, The Democratic Republic of the"
+2300,Mbuji-Mayi,"Congo, The Democratic Republic of the"
+2310,Mwene-Ditu,"Congo, The Democratic Republic of the"
+2307,Tshikapa,"Congo, The Democratic Republic of the"
+2312,Uvira,"Congo, The Democratic Republic of the"
+583,Avarua,Cook Islands
+584,San José,Costa Rica
+2412,Osijek,Croatia
+2411,Rijeka,Croatia
+2410,Split,Croatia
+2409,Zagreb,Croatia
+2420,Bayamo,Cuba
+2415,Camagüey,Cuba
+2426,Ciego de Ávila,Cuba
+2421,Cienfuegos,Cuba
+2418,Guantánamo,Cuba
+2416,Holguín,Cuba
+2413,La Habana,Cuba
+2424,Manzanillo,Cuba
+2423,Matanzas,Cuba
+2419,Pinar del Río,Cuba
+2425,Sancti-Spíritus,Cuba
+2417,Santa Clara,Cuba
+2414,Santiago de Cuba,Cuba
+2422,Victoria de las Tunas,Cuba
+2431,Limassol,Cyprus
+2430,Nicosia,Cyprus
+3340,Brno,Czech Republic
+3345,Ceské Budejovice,Czech Republic
+3346,Hradec Králové,Czech Republic
+3344,Liberec,Czech Republic
+3343,Olomouc,Czech Republic
+3341,Ostrava,Czech Republic
+3348,Pardubice,Czech Republic
+3342,Plzen,Czech Republic
+3339,Praha,Czech Republic
+3347,Ústí nad Labem,Czech Republic
+2812,Abidjan,Côte d’Ivoire
+2813,Bouaké,Côte d’Ivoire
+2815,Daloa,Côte d’Ivoire
+2816,Korhogo,Côte d’Ivoire
+2814,Yamoussoukro,Côte d’Ivoire
+3318,Aalborg,Denmark
+3319,Frederiksberg,Denmark
+3315,København,Denmark
+3317,Odense,Denmark
+3316,Århus,Denmark
+585,Djibouti,Djibouti
+586,Roseau,Dominica
+589,La Romana,Dominican Republic
+592,San Felipe de Puerto Plata,Dominican Republic
+591,San Francisco de Macorís,Dominican Republic
+590,San Pedro de Macorís,Dominican Republic
+588,Santiago de los Caballeros,Dominican Republic
+587,Santo Domingo de Guzmán,Dominican Republic
+1522,Dili,East Timor
+599,Ambato,Ecuador
+595,Cuenca,Ecuador
+601,Duran [Eloy Alfaro],Ecuador
+607,Esmeraldas,Ecuador
+593,Guayaquil,Ecuador
+602,Ibarra,Ecuador
+605,Loja,Ecuador
+596,Machala,Ecuador
+600,Manta,Ecuador
+604,Milagro,Ecuador
+598,Portoviejo,Ecuador
+603,Quevedo,Ecuador
+594,Quito,Ecuador
+606,Ríobamba,Ecuador
+597,Santo Domingo de los Colorados,Ecuador
+609,Alexandria,Egypt
+624,Assuan,Egypt
+618,Asyut,Egypt
+619,Bahtim,Egypt
+632,Banha,Egypt
+627,Bani Suwayf,Egypt
+636,Bilbays,Egypt
+631,Bulaq al-Dakrur,Egypt
+608,Cairo,Egypt
+625,Damanhur,Egypt
+644,Disuq,Egypt
+610,Giza,Egypt
+642,Idfu,Egypt
+622,Ismailia,Egypt
+641,Jirja,Egypt
+623,Kafr al-Dawwar,Egypt
+634,Kafr al-Shaykh,Egypt
+617,Luxor,Egypt
+635,Mallawi,Egypt
+637,Mit Ghamr,Egypt
+612,Port Said,Egypt
+640,Qalyub,Egypt
+628,Qina,Egypt
+629,Sawhaj,Egypt
+630,Shibin al-Kawm,Egypt
+611,Shubra al-Khayma,Egypt
+613,Suez,Egypt
+639,Talkha,Egypt
+615,Tanta,Egypt
+633,Warraq al-Arab,Egypt
+620,Zagazig,Egypt
+638,al-Arish,Egypt
+621,al-Faiyum,Egypt
+643,al-Hawamidiya,Egypt
+614,al-Mahallat al-Kubra,Egypt
+616,al-Mansura,Egypt
+626,al-Minya,Egypt
+651,Apopa,El Salvador
+647,Mejicanos,El Salvador
+650,Nueva San Salvador,El Salvador
+649,San Miguel,El Salvador
+645,San Salvador,El Salvador
+646,Santa Ana,El Salvador
+648,Soyapango,El Salvador
+2972,Malabo,Equatorial Guinea
+652,Asmara,Eritrea
+3791,Tallinn,Estonia
+3792,Tartu,Estonia
+756,Addis Abeba,Ethiopia
+762,Bahir Dar,Ethiopia
+760,Dese,Ethiopia
+757,Dire Dawa,Ethiopia
+759,Gonder,Ethiopia
+761,Mekele,Ethiopia
+758,Nazret,Ethiopia
+763,Stanley,Falkland Islands
+901,Tórshavn,Faroe Islands
+764,Suva,Fiji Islands
+3237,Espoo,Finland
+3236,Helsinki [Helsingfors],Finland
+3242,Lahti,Finland
+3241,Oulu,Finland
+3238,Tampere,Finland
+3240,Turku [Åbo],Finland
+3239,Vantaa,Finland
+2996,Aix-en-Provence,France
+2995,Amiens,France
+2990,Angers,France
+3011,Argenteuil,France
+3002,Besançon,France
+2982,Bordeaux,France
+3007,Boulogne-Billancourt,France
+2992,Brest,France
+3003,Caen,France
+2994,Clermont-Ferrand,France
+2991,Dijon,France
+2989,Grenoble,France
+2984,Le Havre,France
+2993,Le Mans,France
+2986,Lille,France
+2997,Limoges,France
+2976,Lyon,France
+2975,Marseille,France
+3001,Metz,France
+2981,Montpellier,France
+3013,Montreuil,France
+3005,Mulhouse,France
+3009,Nancy,France
+2979,Nantes,France
+2978,Nice,France
+2998,Nîmes,France
+3004,Orléans,France
+2974,Paris,France
+3008,Perpignan,France
+2985,Reims,France
+2983,Rennes,France
+3010,Roubaix,France
+3006,Rouen,France
+2987,St-Étienne,France
+2980,Strasbourg,France
+2988,Toulon,France
+2977,Toulouse,France
+3012,Tourcoing,France
+2999,Tours,France
+3000,Villeurbanne,France
+3014,Cayenne,French Guiana
+3015,Faaa,French Polynesia
+3016,Papeete,French Polynesia
+902,Libreville,Gabon
+904,Banjul,Gambia
+903,Serekunda,Gambia
+908,Batumi,Georgia
+906,Kutaisi,Georgia
+907,Rustavi,Georgia
+909,Sohumi,Georgia
+905,Tbilisi,Georgia
+3097,Aachen,Germany
+3094,Augsburg,Germany
+3144,Bergisch Gladbach,Germany
+3068,Berlin,Germany
+3085,Bielefeld,Germany
+3083,Bochum,Germany
+3087,Bonn,Germany
+3129,Bottrop,Germany
+3096,Braunschweig,Germany
+3077,Bremen,Germany
+3127,Bremerhaven,Germany
+3093,Chemnitz,Germany
+3138,Cottbus,Germany
+3120,Darmstadt,Germany
+3074,Dortmund,Germany
+3082,Dresden,Germany
+3078,Duisburg,Germany
+3157,Düren,Germany
+3076,Düsseldorf,Germany
+3106,Erfurt,Germany
+3149,Erlangen,Germany
+3073,Essen,Germany
+3160,Esslingen am Neckar,Germany
+3072,Frankfurt am Main,Germany
+3105,Freiburg im Breisgau,Germany
+3140,Fürth,Germany
+3088,Gelsenkirchen,Germany
+3136,Gera,Germany
+3126,Göttingen,Germany
+3154,Gütersloh,Germany
+3103,Hagen,Germany
+3095,Halle/Saale,Germany
+3069,Hamburg,Germany
+3110,Hamm,Germany
+3079,Hannover,Germany
+3119,Heidelberg,Germany
+3131,Heilbronn,Germany
+3111,Herne,Germany
+3146,Hildesheim,Germany
+3135,Ingolstadt,Germany
+3153,Iserlohn,Germany
+3152,Jena,Germany
+3150,Kaiserslautern,Germany
+3089,Karlsruhe,Germany
+3107,Kassel,Germany
+3100,Kiel,Germany
+3142,Koblenz,Germany
+3098,Krefeld,Germany
+3071,Köln,Germany
+3080,Leipzig,Germany
+3116,Leverkusen,Germany
+3115,Ludwigshafen am Rhein,Germany
+3102,Lübeck,Germany
+3156,Lünen,Germany
+3099,Magdeburg,Germany
+3109,Mainz,Germany
+3086,Mannheim,Germany
+3155,Marl,Germany
+3143,Moers,Germany
+3070,Munich [München],Germany
+3092,Mönchengladbach,Germany
+3112,Mülheim an der Ruhr,Germany
+3091,Münster,Germany
+3118,Neuss,Germany
+3081,Nürnberg,Germany
+3101,Oberhausen,Germany
+3133,Offenbach am Main,Germany
+3117,Oldenburg,Germany
+3114,Osnabrück,Germany
+3121,Paderborn,Germany
+3132,Pforzheim,Germany
+3122,Potsdam,Germany
+3158,Ratingen,Germany
+3125,Recklinghausen,Germany
+3124,Regensburg,Germany
+3130,Remscheid,Germany
+3139,Reutlingen,Germany
+3104,Rostock,Germany
+3108,Saarbrücken,Germany
+3137,Salzgitter,Germany
+3148,Schwerin,Germany
+3141,Siegen,Germany
+3113,Solingen,Germany
+3075,Stuttgart,Germany
+3151,Trier,Germany
+3134,Ulm,Germany
+3159,Velbert,Germany
+3090,Wiesbaden,Germany
+3147,Witten,Germany
+3128,Wolfsburg,Germany
+3084,Wuppertal,Germany
+3123,Würzburg,Germany
+3145,Zwickau,Germany
+910,Accra,Ghana
+911,Kumasi,Ghana
+914,Sekondi-Takoradi,Ghana
+912,Tamale,Ghana
+913,Tema,Ghana
+915,Gibraltar,Gibraltar
+2401,Athenai,Greece
+2406,Herakleion,Greece
+2407,Kallithea,Greece
+2408,Larisa,Greece
+2404,Patras,Greece
+2405,Peristerion,Greece
+2403,Pireus,Greece
+2402,Thessaloniki,Greece
+917,Nuuk,Greenland
+916,Saint George´s,Grenada
+919,Basse-Terre,Guadeloupe
+918,Les Abymes,Guadeloupe
+921,Agaña,Guam
+920,Tamuning,Guam
+922,Ciudad de Guatemala,Guatemala
+923,Mixco,Guatemala
+925,Quetzaltenango,Guatemala
+924,Villa Nueva,Guatemala
+926,Conakry,Guinea
+927,Bissau,Guinea-Bissau
+928,Georgetown,Guyana
+930,Carrefour,Haiti
+931,Delmas,Haiti
+932,Le-Cap-Haïtien,Haiti
+929,Port-au-Prince,Haiti
+3538,Città del Vaticano,Holy See (Vatican City State)
+935,La Ceiba,Honduras
+934,San Pedro Sula,Honduras
+933,Tegucigalpa,Honduras
+936,Kowloon and New Kowloon,Hong Kong
+937,Victoria,Hong Kong
+3483,Budapest,Hungary
+3484,Debrecen,Hungary
+3488,Györ,Hungary
+3490,Kecskemét,Hungary
+3485,Miskolc,Hungary
+3489,Nyiregyháza,Hungary
+3487,Pécs,Hungary
+3486,Szeged,Hungary
+3491,Székesfehérvár,Hungary
+1449,Reykjavík,Iceland
+1309,Abohar,India
+1344,Achalpur,India
+1233,Adoni,India
+1194,Agartala,India
+1047,Agra,India
+1168,Ahmadnagar,India
+1029,Ahmedabad,India
+1198,Aizawl,India
+1089,Ajmer,India
+1101,Akola,India
+1256,Alandur,India
+1075,Aligarh,India
+1050,Allahabad,India
+1177,Allappuzha (Alleppey),India
+1149,Alwar,India
+1268,Ambala,India
+1360,Ambala Sadar,India
+1141,Ambattur,India
+1083,Amravati,India
+1054,Amritsar,India
+1228,Amroha,India
+1294,Anand,India
+1176,Anantapur,India
+1195,Arrah (Ara),India
+1120,Asansol,India
+1343,Ashoknagar-Kalyangarh,India
+1166,Avadi,India
+1236,Bahraich,India
+1361,Baidyabati,India
+1163,Bally,India
+1278,Balurghat,India
+1340,Banda,India
+1030,Bangalore,India
+1287,Bankura,India
+1353,Bansberia,India
+1137,Barahanagar (Baranagar),India
+1307,Barasat,India
+1123,Barddhaman (Burdwan),India
+1063,Bareilly,India
+1240,Barrackpur,India
+1325,Basirhat,India
+1315,Beawar,India
+1102,Belgaum,India
+1122,Bellary,India
+1285,Berhampore (Baharampur),India
+1357,Bettiah,India
+1121,Bhagalpur,India
+1211,Bharatpur,India
+1241,Bharuch (Broach),India
+1192,Bhatinda (Bathinda),India
+1107,Bhatpara,India
+1090,Bhavnagar,India
+1092,Bhilai,India
+1164,Bhilwara,India
+1272,Bhimavaram,India
+1297,Bhind,India
+1292,Bhir (Bid),India
+1093,Bhiwandi,India
+1270,Bhiwani,India
+1038,Bhopal,India
+1086,Bhubaneswar,India
+1322,Bhuj,India
+1218,Bhusawal,India
+1304,Bidar,India
+1152,Bihar Sharif,India
+1161,Bijapur,India
+1085,Bikaner,India
+1169,Bilaspur,India
+1100,Bokaro Steel City,India
+1148,Brahmapur,India
+1282,Budaun,India
+1250,Bulandshahr,India
+1180,Burhanpur,India
+1175,Burnpur,India
+1026,Calcutta [Kolkata],India
+1084,Calicut (Kozhikode),India
+1334,Champdani,India
+1274,Chandannagar,India
+1073,Chandigarh,India
+1136,Chandrapur,India
+1230,Chapra,India
+1027,Chennai (Madras),India
+1352,Chhindwara,India
+1239,Chittoor,India
+1066,Cochin (Kochi),India
+1048,Coimbatore,India
+1201,Cuddalore,India
+1271,Cuddapah,India
+1214,Dabgram,India
+1347,Damoh,India
+1138,Darbhanga,India
+1119,Davangere,India
+1117,Dehra Dun,India
+1350,Dehri,India
+1025,Delhi,India
+1351,Delhi Cantonment,India
+1186,Dewas,India
+1203,Dhanbad,India
+1113,Dhule (Dhulia),India
+1276,Dibrugarh,India
+1167,Dindigul,India
+1206,Durg,India
+1082,Durgapur,India
+1147,Eluru,India
+1190,Erode,India
+1262,Etawah,India
+1261,Faizabad,India
+1055,Faridabad,India
+1157,Farrukhabad-cum-Fatehgarh,India
+1280,Fatehpur,India
+1143,Firozabad,India
+1237,Gadag Betigeri,India
+1317,Gandhidham,India
+1264,Gandhinagar,India
+1188,Ganganagar,India
+1111,Gaya,India
+1078,Ghaziabad,India
+1341,Godhra,India
+1312,Gonda,India
+1298,Gondiya,India
+1072,Gorakhpur,India
+1324,Gudivada,India
+1108,Gulbarga,India
+1329,Guna,India
+1305,Guntakal,India
+1076,Guntur,India
+1248,Gurgaon,India
+1064,Guwahati (Gauhati),India
+1057,Gwalior,India
+1331,Habra,India
+1330,Haldia,India
+1318,Haldwani-cum-Kathgodam,India
+1290,Halisahar,India
+1043,Haora (Howrah),India
+1217,Hapur,India
+1213,Hardwar (Haridwar),India
+1359,Hassan,India
+1291,Hathras,India
+1338,Hazaribag,India
+1316,Hindupur,India
+1181,Hisar (Hissar),India
+1267,Hoshiarpur,India
+1342,Hospet,India
+1060,Hubli-Dharwad,India
+1202,Hugli-Chinsurah,India
+1028,Hyderabad,India
+1144,Ichalkaranji,India
+1154,Imphal,India
+1037,Indore,India
+1226,Ingraj Bazar (English Bazar),India
+1053,Jabalpur,India
+1036,Jaipur,India
+1071,Jalandhar (Jullundur),India
+1125,Jalgaon,India
+1174,Jalna,India
+1145,Jammu,India
+1099,Jamnagar,India
+1077,Jamshedpur,India
+1234,Jaunpur,India
+1110,Jhansi,India
+1058,Jodhpur,India
+1245,Junagadh,India
+1112,Kakinada,India
+1041,Kalyan,India
+1118,Kamarhati,India
+1208,Kanchipuram,India
+1332,Kanchrapara,India
+1031,Kanpur,India
+1355,Kanpur Cantonment,India
+1210,Karimnagar,India
+1179,Karnal,India
+1088,Kataka (Cuttack),India
+1200,Katihar,India
+1249,Khammam,India
+1219,Khandwa,India
+1171,Kharagpur,India
+1087,Kolhapur,India
+1224,Kollam (Quilon),India
+1260,Korba,India
+1068,Kota,India
+1273,Krishnanagar,India
+1162,Kukatpalle,India
+1301,Kulti-Barakar,India
+1225,Kumbakonam,India
+1131,Kurnool,India
+1197,Lalbahadur Nagar,India
+1155,Latur,India
+1033,Lucknow,India
+1039,Ludhiana,India
+1191,Machilipatnam (Masulipatam),India
+1042,Madurai,India
+1281,Mahbubnagar,India
+1098,Malegaon,India
+1252,Malkajgiri,India
+1346,Mandasor,India
+1275,Mandya,India
+1116,Mangalore,India
+1295,Mango,India
+1135,Mathura,India
+1232,Maunath Bhanjan,India
+1051,Meerut,India
+1349,Meerut Cantonment,India
+1253,Midnapore (Medinipur),India
+1172,Mira Bhayandar,India
+1254,Miraj,India
+1183,Mirzapur-cum-Vindhyachal,India
+1323,Modinagar,India
+1302,Moga,India
+1081,Moradabad,India
+1215,Morena,India
+1362,Morvi,India
+1024,Mumbai (Bombay),India
+1207,Munger (Monghyr),India
+1187,Murwara (Katni),India
+1128,Muzaffarnagar,India
+1126,Muzaffarpur,India
+1074,Mysore,India
+1185,Nadiad,India
+1354,Nagaon,India
+1160,Nagar Coil,India
+1032,Nagpur,India
+1242,Naihati,India
+1115,Nanded (Nander),India
+1277,Nandyal,India
+1059,Nashik (Nasik),India
+1258,Navadwip,India
+1251,Navsari,India
+1104,Nellore,India
+1106,New Bombay,India
+1109,New Delhi,India
+1279,Neyveli,India
+1127,Nizamabad,India
+1216,Noida,India
+1328,North Barrackpur,India
+1209,North Dum Dum,India
+1327,Ongole,India
+1335,Orai,India
+1339,Palayankottai,India
+1265,Palghat (Palakkad),India
+1231,Pali,India
+1293,Pallavaram,India
+1114,Panihati,India
+1142,Panipat,India
+1159,Parbhani,India
+1345,Patan,India
+1263,Pathankot,India
+1129,Patiala,India
+1045,Patna,India
+1310,Pilibhit,India
+1070,Pimpri-Chinchwad,India
+1150,Pondicherry,India
+1283,Porbandar,India
+1238,Proddatur,India
+1336,Pudukkottai,India
+1034,Pune,India
+1257,Puri,India
+1286,Purnea (Purnia),India
+1358,Purulia,India
+1314,Qutubullapur,India
+1246,Rae Bareli,India
+1193,Raichur,India
+1204,Raiganj,India
+1363,Raigarh,India
+1080,Raipur,India
+1255,Raj Nandgaon,India
+1103,Rajahmundry,India
+1288,Rajapalaiyam,India
+1067,Rajkot,India
+1146,Ramagundam,India
+1124,Rampur,India
+1062,Ranchi,India
+1165,Ratlam,India
+1140,Raurkela,India
+1223,Raurkela Civil Township,India
+1247,Rewa,India
+1321,Rishra,India
+1133,Rohtak,India
+1156,Sagar,India
+1094,Saharanpur,India
+1096,Salem,India
+1244,Sambalpur,India
+1205,Sambhal,India
+1158,Sangli,India
+1296,Santipur,India
+1337,Sasaram,India
+1348,Satara,India
+1196,Satna,India
+1184,Secunderabad,India
+1229,Serampore,India
+1130,Shahjahanpur,India
+1065,Shambajinagar (Aurangabad),India
+1243,Shillong,India
+1170,Shimoga,India
+1303,Shivapuri,India
+1212,Sikar,India
+1284,Silchar,India
+1139,Siliguri (Shiliguri),India
+1259,Sirsa,India
+1269,Sitapur,India
+1061,Solapur (Sholapur),India
+1221,Sonipat (Sonepat),India
+1134,South Dum Dum,India
+1046,Srinagar,India
+1035,Surat,India
+1313,Surendranagar,India
+1308,Tambaram,India
+1319,Tellicherry (Thalassery),India
+1222,Tenali,India
+1049,Thane (Thana),India
+1151,Thanjavur,India
+1069,Thiruvananthapuram (Trivandrum,India
+1227,Timkur,India
+1091,Tiruchirapalli,India
+1235,Tirunelveli,India
+1178,Tirupati,India
+1132,Tiruppur (Tirupper),India
+1299,Tiruvannamalai,India
+1182,Tiruvottiyur,India
+1289,Titagarh,India
+1333,Tonk,India
+1153,Tuticorin,India
+1105,Udaipur,India
+1097,Ujjain,India
+1095,Ulhasnagar,India
+1199,Uluberia,India
+1306,Unnao,India
+1326,Uttarpara-Kotrung,India
+1040,Vadodara (Baroda),India
+1311,Valparai,India
+1044,Varanasi (Benares),India
+1364,Vejalpur,India
+1173,Vellore,India
+1266,Veraval,India
+1356,Vidisha,India
+1056,Vijayawada,India
+1052,Vishakhapatnam,India
+1189,Vizianagaram,India
+1079,Warangal,India
+1320,Wardha,India
+1220,Yamuna Nagar,India
+1300,Yeotmal (Yavatmal),India
+971,Ambon,Indonesia
+961,Balikpapan,Indonesia
+982,Banda Aceh,Indonesia
+948,Bandar Lampung,Indonesia
+941,Bandung,Indonesia
+952,Banjarmasin,Indonesia
+1022,Banyuwangi,Indonesia
+1019,Batam,Indonesia
+949,Bekasi,Indonesia
+980,Bengkulu,Indonesia
+988,Binjai,Indonesia
+993,Blitar,Indonesia
+966,Bogor,Indonesia
+997,Cianjur,Indonesia
+1006,Cibinong,Indonesia
+973,Cilacap,Indonesia
+996,Cilegon,Indonesia
+960,Cimahi,Indonesia
+974,Cimanggis,Indonesia
+977,Ciomas,Indonesia
+998,Ciparay,Indonesia
+967,Ciputat,Indonesia
+969,Cirebon,Indonesia
+1002,Citeureup,Indonesia
+954,Denpasar,Indonesia
+959,Depok,Indonesia
+1001,Depok,Indonesia
+1010,Garut,Indonesia
+1014,Gorontalo,Indonesia
+939,Jakarta,Indonesia
+958,Jambi,Indonesia
+1013,Jaya Pura,Indonesia
+972,Jember,Indonesia
+1017,Jombang,Indonesia
+981,Karawang,Indonesia
+970,Kediri,Indonesia
+1012,Kendari,Indonesia
+1004,Klaten,Indonesia
+1011,Kudus,Indonesia
+985,Kupang,Indonesia
+999,Lhokseumawe,Indonesia
+979,Madiun,Indonesia
+992,Magelang,Indonesia
+1015,Majalaya,Indonesia
+947,Malang,Indonesia
+962,Manado,Indonesia
+963,Mataram,Indonesia
+942,Medan,Indonesia
+1008,Mojokerto,Indonesia
+950,Padang,Indonesia
+1020,Padang Sidempuan,Indonesia
+1007,Palangka Raya,Indonesia
+943,Palembang,Indonesia
+983,Palu,Indonesia
+991,Pangkal Pinang,Indonesia
+984,Pasuruan,Indonesia
+964,Pekalongan,Indonesia
+953,Pekan Baru,Indonesia
+1003,Pemalang,Indonesia
+975,Pematang Siantar,Indonesia
+987,Percut Sei Tuan,Indonesia
+1016,Pondok Aren,Indonesia
+968,Pondokgede,Indonesia
+956,Pontianak,Indonesia
+995,Probolinggo,Indonesia
+1009,Purwakarta,Indonesia
+976,Purwokerto,Indonesia
+1005,Salatiga,Indonesia
+957,Samarinda,Indonesia
+1021,Sawangan,Indonesia
+945,Semarang,Indonesia
+994,Serang,Indonesia
+989,Sukabumi,Indonesia
+1018,Sunggal,Indonesia
+940,Surabaya,Indonesia
+951,Surakarta,Indonesia
+1000,Taman,Indonesia
+944,Tangerang,Indonesia
+1023,Tanjung Pinang,Indonesia
+978,Tasikmalaya,Indonesia
+986,Tebing Tinggi,Indonesia
+965,Tegal,Indonesia
+946,Ujung Pandang,Indonesia
+990,Waru,Indonesia
+955,Yogyakarta,Indonesia
+1404,Abadan,Iran
+1386,Ahvaz,Iran
+1412,Amol,Iran
+1433,Andimeshk,Iran
+1394,Arak,Iran
+1395,Ardebil,Iran
+1414,Babol,Iran
+1439,Bandar-e Anzali,Iran
+1400,Bandar-e-Abbas,Iran
+1424,Birjand,Iran
+1422,Bojnurd,Iran
+1403,Borujerd,Iran
+1426,Bukan,Iran
+1417,Bushehr,Iran
+1405,Dezful,Iran
+1382,Esfahan,Iran
+1402,Eslamshahr,Iran
+1429,Gonbad-e Qabus,Iran
+1408,Gorgan,Iran
+1392,Hamadan,Iran
+1425,Ilam,Iran
+1443,Jahrom,Iran
+1385,Karaj,Iran
+1406,Kashan,Iran
+1393,Kerman,Iran
+1388,Kermanshah,Iran
+1411,Khomeynishahr,Iran
+1401,Khorramabad,Iran
+1434,Khorramshahr,Iran
+1415,Khoy,Iran
+1431,Mahabad,Iran
+1416,Malayer,Iran
+1423,Maragheh,Iran
+1441,Marand,Iran
+1436,Marv Dasht,Iran
+1381,Mashhad,Iran
+1427,Masjed-e-Soleyman,Iran
+1445,Miandoab,Iran
+1409,Najafabad,Iran
+1413,Neyshabur,Iran
+1418,Qaemshahr,Iran
+1419,Qarchak,Iran
+1397,Qazvin,Iran
+1420,Qods,Iran
+1387,Qom,Iran
+1446,Qomsheh,Iran
+1440,Rafsanjan,Iran
+1391,Rasht,Iran
+1410,Sabzevar,Iran
+1399,Sanandaj,Iran
+1428,Saqqez,Iran
+1407,Sari,Iran
+1430,Saveh,Iran
+1444,Semnan,Iran
+1438,Shahr-e Kord,Iran
+1435,Shahrud,Iran
+1384,Shiraz,Iran
+1421,Sirjan,Iran
+1383,Tabriz,Iran
+1380,Teheran,Iran
+1442,Torbat-e Heydariyeh,Iran
+1389,Urmia,Iran
+1432,Varamin,Iran
+1396,Yazd,Iran
+1437,Zabol,Iran
+1390,Zahedan,Iran
+1398,Zanjan,Iran
+1365,Baghdad,Iraq
+1379,Baquba,Iraq
+1369,Basra,Iraq
+1367,Irbil,Iraq
+1372,Karbala,Iraq
+1368,Kirkuk,Iraq
+1366,Mosul,Iraq
+1375,al-Amara,Iraq
+1376,al-Diwaniya,Iraq
+1373,al-Hilla,Iraq
+1378,al-Kut,Iraq
+1371,al-Najaf,Iraq
+1374,al-Nasiriya,Iraq
+1377,al-Ramadi,Iraq
+1370,al-Sulaymaniya,Iraq
+1448,Cork,Ireland
+1447,Dublin,Ireland
+1457,Ashdod,Israel
+1462,Ashqelon,Israel
+1459,Bat Yam,Israel
+1454,Beerseba,Israel
+1460,Bene Beraq,Israel
+1452,Haifa,Israel
+1455,Holon,Israel
+1450,Jerusalem,Israel
+1458,Netanya,Israel
+1456,Petah Tiqwa,Israel
+1461,Ramat Gan,Israel
+1463,Rehovot,Israel
+1453,Rishon Le Ziyyon,Israel
+1451,Tel Aviv-Jaffa,Israel
+1519,Alessandria,Italy
+1506,Ancona,Italy
+1513,Andria,Italy
+1518,Arezzo,Italy
+1473,Bari,Italy
+1517,Barletta,Italy
+1497,Bergamo,Italy
+1470,Bologna,Italy
+1508,Bolzano,Italy
+1480,Brescia,Italy
+1514,Brindisi,Italy
+1485,Cagliari,Italy
+1472,Catania,Italy
+1509,Catanzaro,Italy
+1520,Cesena,Italy
+1492,Ferrara,Italy
+1471,Firenze,Italy
+1488,Foggia,Italy
+1502,Forlì,Italy
+1469,Genova,Italy
+1515,Giugliano in Campania,Italy
+1510,La Spezia,Italy
+1499,Latina,Italy
+1507,Lecce,Italy
+1486,Livorno,Italy
+1475,Messina,Italy
+1465,Milano,Italy
+1482,Modena,Italy
+1496,Monza,Italy
+1466,Napoli,Italy
+1504,Novara,Italy
+1478,Padova,Italy
+1468,Palermo,Italy
+1484,Parma,Italy
+1487,Perugia,Italy
+1521,Pesaro,Italy
+1498,Pescara,Italy
+1505,Piacenza,Italy
+1516,Pisa,Italy
+1483,Prato,Italy
+1491,Ravenna,Italy
+1481,Reggio di Calabria,Italy
+1489,Reggio nell´ Emilia,Italy
+1493,Rimini,Italy
+1464,Roma,Italy
+1490,Salerno,Italy
+1495,Sassari,Italy
+1494,Syrakusa,Italy
+1479,Taranto,Italy
+1501,Terni,Italy
+1467,Torino,Italy
+1512,Torre del Greco,Italy
+1503,Trento,Italy
+1477,Trieste,Italy
+1511,Udine,Italy
+1474,Venezia,Italy
+1476,Verona,Italy
+1500,Vicenza,Italy
+1530,Kingston,Jamaica
+1531,Portmore,Jamaica
+1529,Spanish Town,Jamaica
+1703,Abiko,Japan
+1630,Ageo,Japan
+1717,Aizuwakamatsu,Japan
+1600,Akashi,Japan
+1741,Akishima,Japan
+1594,Akita,Japan
+1555,Amagasaki,Japan
+1668,Anjo,Japan
+1598,Aomori,Japan
+1577,Asahikawa,Japan
+1727,Asaka,Japan
+1659,Ashikaga,Japan
+1628,Atsugi,Japan
+1699,Beppu,Japan
+1544,Chiba,Japan
+1627,Chigasaki,Japan
+1636,Chofu,Japan
+1695,Daito,Japan
+1720,Ebetsu,Japan
+1726,Ebina,Japan
+1626,Fuchu,Japan
+1624,Fuji,Japan
+1702,Fujieda,Japan
+1763,Fujimi,Japan
+1714,Fujinomiya,Japan
+1576,Fujisawa,Japan
+1750,Fukaya,Japan
+1616,Fukui,Japan
+1539,Fukuoka,Japan
+1602,Fukushima,Japan
+1575,Fukuyama,Japan
+1551,Funabashi,Japan
+1570,Gifu,Japan
+1719,Habikino,Japan
+1620,Hachinohe,Japan
+1553,Hachioji,Japan
+1658,Hadano,Japan
+1599,Hakodate,Japan
+1549,Hamamatsu,Japan
+1734,Handa,Japan
+1718,Higashihiroshima,Japan
+1728,Higashikurume,Japan
+1770,Higashimatsuyama,Japan
+1686,Higashimurayama,Japan
+1552,Higashiosaka,Japan
+1746,Hikone,Japan
+1556,Himeji,Japan
+1657,Hino,Japan
+1571,Hirakata,Japan
+1617,Hiratsuka,Japan
+1646,Hirosaki,Japan
+1541,Hiroshima,Japan
+1641,Hitachi,Japan
+1674,Hitachinaka,Japan
+1721,Hofu,Japan
+1756,Hoya,Japan
+1612,Ibaraki,Japan
+1607,Ichihara,Japan
+1563,Ichikawa,Japan
+1609,Ichinomiya,Japan
+1738,Iida,Japan
+1749,Ikeda,Japan
+1729,Ikoma,Japan
+1716,Imabari,Japan
+1759,Inazawa,Japan
+1679,Iruma,Japan
+1772,Isahaya,Japan
+1751,Ise,Japan
+1761,Isehara,Japan
+1709,Isesaki,Japan
+1713,Ishinomaki,Japan
+1643,Itami,Japan
+1581,Iwaki,Japan
+1742,Iwakuni,Japan
+1732,Iwatsuki,Japan
+1656,Izumi,Japan
+1774,Izumisano,Japan
+1691,Joetsu,Japan
+1533,Jokohama [Yokohama],Japan
+1684,Kadoma,Japan
+1550,Kagoshima,Japan
+1694,Kakamigahara,Japan
+1611,Kakogawa,Japan
+1754,Kamagaya,Japan
+1654,Kamakura,Japan
+1775,Kameoka,Japan
+1561,Kanazawa,Japan
+1773,Kanuma,Japan
+1697,Kariya,Japan
+1707,Kashihara,Japan
+1593,Kashiwa,Japan
+1778,Kashiwazaki,Japan
+1753,Kasuga,Japan
+1605,Kasugai,Japan
+1635,Kasukabe,Japan
+1715,Kawachinagano,Japan
+1589,Kawagoe,Japan
+1562,Kawaguchi,Japan
+1673,Kawanishi,Japan
+1540,Kawasaki,Japan
+1771,Kimitsu,Japan
+1537,Kioto,Japan
+1722,Kiryu,Japan
+1711,Kisarazu,Japan
+1640,Kishiwada,Japan
+1542,Kitakyushu,Japan
+1730,Kitami,Japan
+1538,Kobe,Japan
+1592,Kochi,Japan
+1648,Kodaira,Japan
+1638,Kofu,Japan
+1731,Koganei,Japan
+1740,Kokubunji,Japan
+1682,Komaki,Japan
+1736,Komatsu,Japan
+1766,Konan,Japan
+1587,Koriyama,Japan
+1596,Koshigaya,Japan
+1665,Kumagaya,Japan
+1546,Kumamoto,Japan
+1569,Kurashiki,Japan
+1633,Kure,Japan
+1623,Kurume,Japan
+1743,Kusatsu,Japan
+1639,Kushiro,Japan
+1744,Kuwana,Japan
+1578,Machida,Japan
+1604,Maebashi,Japan
+1768,Maizuru,Japan
+1688,Matsubara,Japan
+1560,Matsudo,Japan
+1672,Matsue,Japan
+1632,Matsumoto,Japan
+1708,Matsusaka,Japan
+1559,Matsuyama,Japan
+1701,Minoo,Japan
+1693,Misato,Japan
+1733,Mishima,Japan
+1655,Mitaka,Japan
+1618,Mito,Japan
+1692,Miyakonojo,Japan
+1595,Miyazaki,Japan
+1776,Mobara,Japan
+1666,Moriguchi,Japan
+1603,Morioka,Japan
+1735,Muroran,Japan
+1689,Musashino,Japan
+1582,Nagano,Japan
+1642,Nagaoka,Japan
+1676,Nagareyama,Japan
+1567,Nagasaki,Japan
+1535,Nagoya,Japan
+1597,Naha,Japan
+1579,Nara,Japan
+1669,Narashino,Japan
+1777,Narita,Japan
+1613,Neyagawa,Japan
+1554,Niigata,Japan
+1700,Niihama,Japan
+1675,Niiza,Japan
+1572,Nishinomiya,Japan
+1757,Nishio,Japan
+1704,Nobeoka,Japan
+1712,Noda,Japan
+1629,Numazu,Japan
+1650,Obihiro,Japan
+1637,Odawara,Japan
+1671,Ogaki,Japan
+1566,Oita,Japan
+1547,Okayama,Japan
+1588,Okazaki,Japan
+1723,Okinawa,Japan
+1683,Ome,Japan
+1564,Omiya,Japan
+1681,Omuta,Japan
+1769,Onomichi,Japan
+1534,Osaka,Japan
+1680,Ota,Japan
+1667,Otaru,Japan
+1606,Otsu,Japan
+1670,Oyama,Japan
+1652,Saga,Japan
+1548,Sagamihara,Japan
+1760,Sakado,Japan
+1545,Sakai,Japan
+1752,Sakata,Japan
+1653,Sakura,Japan
+1745,Sanda,Japan
+1536,Sapporo,Japan
+1619,Sasebo,Japan
+1661,Sayama,Japan
+1543,Sendai,Japan
+1696,Seto,Japan
+1622,Shimizu,Japan
+1614,Shimonoseki,Japan
+1557,Shizuoka,Japan
+1625,Soka,Japan
+1585,Suita,Japan
+1645,Suzuka,Japan
+1664,Tachikawa,Japan
+1748,Tajimi,Japan
+1586,Takamatsu,Japan
+1649,Takaoka,Japan
+1634,Takarazuka,Japan
+1762,Takasago,Japan
+1621,Takasaki,Japan
+1580,Takatsuki,Japan
+1678,Tama,Japan
+1747,Toda,Japan
+1758,Tokai,Japan
+1590,Tokorozawa,Japan
+1610,Tokushima,Japan
+1739,Tokuyama,Japan
+1532,Tokyo,Japan
+1651,Tomakomai,Japan
+1705,Tondabayashi,Japan
+1677,Tottori,Japan
+1591,Toyama,Japan
+1583,Toyohashi,Japan
+1725,Toyokawa,Japan
+1573,Toyonaka,Japan
+1584,Toyota,Japan
+1660,Tsu,Japan
+1690,Tsuchiura,Japan
+1663,Tsukuba,Japan
+1755,Tsuruoka,Japan
+1779,Tsuyama,Japan
+1647,Ube,Japan
+1706,Ueda,Japan
+1644,Uji,Japan
+1764,Urasoe,Japan
+1558,Urawa,Japan
+1698,Urayasu,Japan
+1565,Utsunomiya,Japan
+1574,Wakayama,Japan
+1662,Yachiyo,Japan
+1724,Yaizu,Japan
+1615,Yamagata,Japan
+1685,Yamaguchi,Japan
+1631,Yamato,Japan
+1767,Yamatokoriyama,Japan
+1608,Yao,Japan
+1737,Yatsushiro,Japan
+1601,Yokkaichi,Japan
+1568,Yokosuka,Japan
+1687,Yonago,Japan
+1765,Yonezawa,Japan
+1710,Zama,Japan
+1786,Amman,Jordan
+1788,Irbid,Jordan
+1790,Wadi al-Sir,Jordan
+1789,al-Rusayfa,Jordan
+1787,al-Zarqa,Jordan
+1860,Almaty,Kazakstan
+1874,Aqtau,Kazakstan
+1868,Aqtöbe,Kazakstan
+1864,Astana,Kazakstan
+1875,Atyrau,Kazakstan
+1876,Ekibastuz,Kazakstan
+1877,Kökshetau,Kazakstan
+1871,Oral,Kazakstan
+1866,Pavlodar,Kazakstan
+1870,Petropavl,Kazakstan
+1861,Qaraghandy,Kazakstan
+1869,Qostanay,Kazakstan
+1873,Qyzylorda,Kazakstan
+1878,Rudnyy,Kazakstan
+1867,Semey,Kazakstan
+1862,Shymkent,Kazakstan
+1879,Taldyqorghan,Kazakstan
+1863,Taraz,Kazakstan
+1872,Temirtau,Kazakstan
+1880,Zhezqazghan,Kazakstan
+1865,Öskemen,Kazakstan
+1886,Eldoret,Kenya
+1883,Kisumu,Kenya
+1885,Machakos,Kenya
+1887,Meru,Kenya
+1882,Mombasa,Kenya
+1881,Nairobi,Kenya
+1884,Nakuru,Kenya
+1888,Nyeri,Kenya
+2256,Bairiki,Kiribati
+2255,Bikenibeu,Kiribati
+2428,Jalib al-Shuyukh,Kuwait
+2429,Kuwait,Kuwait
+2427,al-Salimiya,Kuwait
+2253,Bishkek,Kyrgyzstan
+2254,Osh,Kyrgyzstan
+2433,Savannakhet,Laos
+2432,Vientiane,Laos
+2435,Daugavpils,Latvia
+2436,Liepaja,Latvia
+2434,Riga,Latvia
+2438,Beirut,Lebanon
+2439,Tripoli,Lebanon
+2437,Maseru,Lesotho
+2440,Monrovia,Liberia
+2442,Bengasi,Libyan Arab Jamahiriya
+2443,Misrata,Libyan Arab Jamahiriya
+2441,Tripoli,Libyan Arab Jamahiriya
+2444,al-Zawiya,Libyan Arab Jamahiriya
+2445,Schaan,Liechtenstein
+2446,Vaduz,Liechtenstein
+2448,Kaunas,Lithuania
+2449,Klaipeda,Lithuania
+2451,Panevezys,Lithuania
+2447,Vilnius,Lithuania
+2450,Šiauliai,Lithuania
+2452,Luxembourg [Luxemburg/Lëtzebuerg],Luxembourg
+2454,Macao,Macao
+2460,Skopje,Macedonia
+2455,Antananarivo,Madagascar
+2457,Antsirabé,Madagascar
+2459,Fianarantsoa,Madagascar
+2458,Mahajanga,Madagascar
+2456,Toamasina,Madagascar
+2461,Blantyre,Malawi
+2462,Lilongwe,Malawi
+2478,Alor Setar,Malaysia
+2465,Ipoh,Malaysia
+2466,Johor Baharu,Malaysia
+2468,Kelang,Malaysia
+2471,Kota Bharu,Malaysia
+2464,Kuala Lumpur,Malaysia
+2469,Kuala Terengganu,Malaysia
+2472,Kuantan,Malaysia
+2475,Kuching,Malaysia
+2467,Petaling Jaya,Malaysia
+2470,Pinang,Malaysia
+2477,Sandakan,Malaysia
+2479,Selayang Baru,Malaysia
+2474,Seremban,Malaysia
+2481,Shah Alam,Malaysia
+2476,Sibu,Malaysia
+2480,Sungai Petani,Malaysia
+2473,Taiping,Malaysia
+2463,Male,Maldives
+2482,Bamako,Mali
+2483,Birkirkara,Malta
+2484,Valletta,Malta
+2507,Dalap-Uliga-Darrit,Marshall Islands
+2508,Fort-de-France,Martinique
+2509,Nouakchott,Mauritania
+2510,Nouâdhibou,Mauritania
+2512,Beau Bassin-Rose Hill,Mauritius
+2511,Port-Louis,Mauritius
+2513,Vacoas-Phoenix,Mauritius
+2514,Mamoutzou,Mayotte
+2528,Acapulco de Juárez,Mexico
+2656,Acuña,Mexico
+2655,Acámbaro,Mexico
+2535,Aguascalientes,Mexico
+2559,Ahome,Mexico
+2623,Allende,Mexico
+2654,Almoloya de Juárez,Mexico
+2634,Altamira,Mexico
+2648,Apatzingán,Mexico
+2568,Apodaca,Mexico
+2546,Atizapán de Zaragoza,Mexico
+2649,Atlixco,Mexico
+2553,Benito Juárez,Mexico
+2622,Boca del Río,Mexico
+2560,Cajeme,Mexico
+2585,Campeche,Mexico
+2603,Carmen,Mexico
+2556,Celaya,Mexico
+2541,Centro (Villahermosa),Mexico
+2583,Chalco,Mexico
+2531,Chihuahua,Mexico
+2665,Chilapa de Alvarez,Mexico
+2593,Chilpancingo de los Bravo,Mexico
+2544,Chimalhuacán,Mexico
+2596,Ciudad Madero,Mexico
+2614,Ciudad Valles,Mexico
+2515,Ciudad de México,Mexico
+2577,Coacalco de Berriozábal,Mexico
+2573,Coatzacoalcos,Mexico
+2630,Colima,Mexico
+2607,Comalcalco,Mexico
+2661,Comitán de Domínguez,Mexico
+2674,Cosoleacaque,Mexico
+2637,Cuauhtémoc,Mexico
+2548,Cuautitlán Izcalli,Mexico
+2611,Cuautla,Mexico
+2561,Cuernavaca,Mexico
+2527,Culiacán,Mexico
+2662,Cunduacán,Mexico
+2584,Cárdenas,Mexico
+2600,Córdoba,Mexico
+2650,Delicias,Mexico
+2631,Dolores Hidalgo,Mexico
+2543,Durango,Mexico
+2517,Ecatepec de Morelos,Mexico
+2686,El Fuerte,Mexico
+2652,El Mante,Mexico
+2558,Ensenada,Mexico
+2595,Fresnillo,Mexico
+2579,General Escobedo,Mexico
+2516,Guadalajara,Mexico
+2533,Guadalupe,Mexico
+2657,Guadalupe,Mexico
+2619,Guanajuato,Mexico
+2569,Guasave,Mexico
+2629,Guaymas,Mexico
+2570,Gómez Palacio,Mexico
+2538,Hermosillo,Mexico
+2659,Hidalgo,Mexico
+2666,Hidalgo del Parral,Mexico
+2658,Huejutla de Reyes,Mexico
+2610,Huimanguillo,Mexico
+2592,Huixquilucan,Mexico
+2639,Iguala de la Independencia,Mexico
+2549,Irapuato,Mexico
+2567,Ixtapaluca,Mexico
+2651,Ixtlahuaca,Mexico
+2605,Jiutepec,Mexico
+2676,José Azueta,Mexico
+2520,Juárez,Mexico
+2586,La Paz,Mexico
+2589,La Paz,Mexico
+2632,Lagos de Moreno,Mexico
+2673,Las Margaritas,Mexico
+2653,Lerdo,Mexico
+2671,Lerma,Mexico
+2522,León,Mexico
+2660,Los Cabos,Mexico
+2604,Lázaro Cárdenas,Mexico
+2625,Macuspana,Mexico
+2638,Manzanillo,Mexico
+2646,Martínez de la Torre,Mexico
+2554,Matamoros,Mexico
+2684,Matamoros,Mexico
+2557,Mazatlán,Mexico
+2590,Metepec,Mexico
+2526,Mexicali,Mexico
+2612,Minatitlán,Mexico
+2591,Monclova,Mexico
+2523,Monterrey,Mexico
+2537,Morelia,Mexico
+2530,Mérida,Mexico
+2525,Naucalpan de Juárez,Mexico
+2620,Navojoa,Mexico
+2615,Navolato,Mexico
+2519,Nezahualcóyotl,Mexico
+2572,Nicolás Romero,Mexico
+2609,Nogales,Mexico
+2564,Nuevo Laredo,Mexico
+2576,Oaxaca de Juárez,Mexico
+2602,Ocosingo,Mexico
+2647,Orizaba,Mexico
+2587,Othón P. Blanco (Chetumal),Mexico
+2578,Pachuca de Soto,Mexico
+2606,Papantla,Mexico
+2633,Piedras Negras,Mexico
+2613,Poza Rica de Hidalgo,Mexico
+2518,Puebla,Mexico
+2594,Puerto Vallarta,Mexico
+2685,Pánuco,Mexico
+2617,Pénjamo,Mexico
+2536,Querétaro,Mexico
+2552,Reynosa,Mexico
+2663,Río Bravo,Mexico
+2580,Salamanca,Mexico
+2539,Saltillo,Mexico
+2681,Salvatierra,Mexico
+2618,San Andrés Tuxtla,Mexico
+2627,San Cristóbal de las Casas,Mexico
+2678,San Felipe,Mexico
+2599,San Felipe del Progreso,Mexico
+2667,San Francisco del Rincón,Mexico
+2626,San Juan Bautista Tuxtepec,Mexico
+2598,San Juan del Río,Mexico
+2532,San Luis Potosí,Mexico
+2616,San Luis Río Colorado,Mexico
+2675,San Luis de la Paz,Mexico
+2644,San Martín Texmelucan,Mexico
+2542,San Nicolás de los Garza,Mexico
+2670,San Pedro Cholula,Mexico
+2636,San Pedro Garza García,Mexico
+2581,Santa Catarina,Mexico
+2677,Santiago Ixcuintla,Mexico
+2624,Silao,Mexico
+2597,Soledad de Graciano Sánchez,Mexico
+2566,Tampico,Mexico
+2680,Tantoyuca,Mexico
+2571,Tapachula,Mexico
+2668,Taxco de Alarcón,Mexico
+2672,Tecomán,Mexico
+2601,Tecámac,Mexico
+2582,Tehuacán,Mexico
+2679,Tejupilco,Mexico
+2664,Temapache,Mexico
+2683,Temixco,Mexico
+2645,Tepatitlán de Morelos,Mexico
+2565,Tepic,Mexico
+2588,Texcoco,Mexico
+2687,Tierra Blanca,Mexico
+2521,Tijuana,Mexico
+2641,Tlajomulco de Zúñiga,Mexico
+2529,Tlalnepantla de Baz,Mexico
+2545,Tlaquepaque,Mexico
+2534,Toluca,Mexico
+2562,Tonalá,Mexico
+2540,Torreón,Mexico
+2642,Tulancingo de Bravo,Mexico
+2682,Tultepec,Mexico
+2551,Tultitlán,Mexico
+2550,Tuxtla Gutiérrez,Mexico
+2635,Túxpam,Mexico
+2574,Uruapan,Mexico
+2563,Valle de Chalco Solidaridad,Mexico
+2628,Valle de Santiago,Mexico
+2547,Veracruz,Mexico
+2575,Victoria,Mexico
+2555,Xalapa,Mexico
+2640,Zacatecas,Mexico
+2608,Zamora,Mexico
+2524,Zapopan,Mexico
+2643,Zinacantepec,Mexico
+2621,Zitácuaro,Mexico
+2669,Zumpango,Mexico
+2689,Palikir,"Micronesia, Federated States of"
+2688,Weno,"Micronesia, Federated States of"
+2692,Balti,Moldova
+2693,Bender (Tîghina),Moldova
+2690,Chisinau,Moldova
+2691,Tiraspol,Moldova
+2695,Monaco-Ville,Monaco
+2694,Monte-Carlo,Monaco
+2696,Ulan Bator,Mongolia
+2697,Plymouth,Montserrat
+2496,Agadir,Morocco
+2499,Beni-Mellal,Morocco
+2485,Casablanca,Morocco
+2506,El Araich,Morocco
+2501,El Jadida,Morocco
+2488,Fès,Morocco
+2498,Khouribga,Morocco
+2503,Ksar el Kebir,Morocco
+2493,Kénitra,Morocco
+2487,Marrakech,Morocco
+2491,Meknès,Morocco
+2497,Mohammedia,Morocco
+2502,Nador,Morocco
+2492,Oujda,Morocco
+2486,Rabat,Morocco
+2495,Safi,Morocco
+2490,Salé,Morocco
+2504,Settat,Morocco
+2489,Tanger,Morocco
+2505,Taza,Morocco
+2500,Témara,Morocco
+2494,Tétouan,Morocco
+2700,Beira,Mozambique
+2702,Chimoio,Mozambique
+2708,Gurue,Mozambique
+2698,Maputo,Mozambique
+2699,Matola,Mozambique
+2709,Maxixe,Mozambique
+2705,Mocuba,Mozambique
+2701,Nampula,Mozambique
+2703,Naçala-Porto,Mozambique
+2704,Quelimane,Mozambique
+2706,Tete,Mozambique
+2707,Xai-Xai,Mozambique
+2714,Bassein (Pathein),Myanmar
+2722,Henzada (Hinthada),Myanmar
+2720,Lashio (Lasho),Myanmar
+2711,Mandalay,Myanmar
+2718,Meikhtila,Myanmar
+2719,Mergui (Myeik),Myanmar
+2715,Monywa,Myanmar
+2712,Moulmein (Mawlamyine),Myanmar
+2723,Myingyan,Myanmar
+2725,Pagakku (Pakokku),Myanmar
+2713,Pegu (Bago),Myanmar
+2721,Prome (Pyay),Myanmar
+2710,Rangoon (Yangon),Myanmar
+2716,Sittwe (Akyab),Myanmar
+2717,Taunggyi (Taunggye),Myanmar
+2724,Tavoy (Dawei),Myanmar
+2726,Windhoek,Namibia
+2727,Yangor,Nauru
+2728,Yaren,Nauru
+2730,Biratnagar,Nepal
+2733,Birgunj,Nepal
+2729,Kathmandu,Nepal
+2732,Lalitapur,Nepal
+2731,Pokhara,Nepal
+32,Alkmaar,Netherlands
+17,Almere,Netherlands
+21,Amersfoort,Netherlands
+5,Amsterdam,Netherlands
+13,Apeldoorn,Netherlands
+18,Arnhem,Netherlands
+12,Breda,Netherlands
+30,Delft,Netherlands
+23,Dordrecht,Netherlands
+29,Ede,Netherlands
+9,Eindhoven,Netherlands
+27,Emmen,Netherlands
+15,Enschede,Netherlands
+11,Groningen,Netherlands
+7,Haag,Netherlands
+16,Haarlem,Netherlands
+25,Haarlemmermeer,Netherlands
+31,Heerlen,Netherlands
+24,Leiden,Netherlands
+22,Maastricht,Netherlands
+14,Nijmegen,Netherlands
+6,Rotterdam,Netherlands
+10,Tilburg,Netherlands
+8,Utrecht,Netherlands
+19,Zaanstad,Netherlands
+26,Zoetermeer,Netherlands
+28,Zwolle,Netherlands
+20,´s-Hertogenbosch,Netherlands
+33,Willemstad,Netherlands Antilles
+3493,Nouméa,New Caledonia
+3494,Auckland,New Zealand
+3495,Christchurch,New Zealand
+3500,Dunedin,New Zealand
+3501,Hamilton,New Zealand
+3502,Lower Hutt,New Zealand
+3496,Manukau,New Zealand
+3497,North Shore,New Zealand
+3498,Waitakere,New Zealand
+3499,Wellington,New Zealand
+2736,Chinandega,Nicaragua
+2735,León,Nicaragua
+2734,Managua,Nicaragua
+2737,Masaya,Nicaragua
+2740,Maradi,Niger
+2738,Niamey,Niger
+2739,Zinder,Niger
+2760,Aba,Nigeria
+2747,Abeokuta,Nigeria
+2754,Abuja,Nigeria
+2753,Ado-Ekiti,Nigeria
+2801,Agege,Nigeria
+2779,Akure,Nigeria
+2797,Awka,Nigeria
+2765,Benin City,Nigeria
+2791,Bida,Nigeria
+2777,Calabar,Nigeria
+2788,Deba Habe,Nigeria
+2759,Ede,Nigeria
+2782,Effon-Alaiye,Nigeria
+2800,Ejigbo,Nigeria
+2758,Enugu,Nigeria
+2804,Epe,Nigeria
+2798,Gombe,Nigeria
+2780,Gusau,Nigeria
+2742,Ibadan,Nigeria
+2761,Ife,Nigeria
+2799,Igboho,Nigeria
+2781,Ijebu-Ode,Nigeria
+2786,Ikare,Nigeria
+2764,Ikerre,Nigeria
+2792,Ikire,Nigeria
+2775,Ikirun,Nigeria
+2772,Ikorodu,Nigeria
+2762,Ila,Nigeria
+2773,Ilawe-Ekiti,Nigeria
+2750,Ilesha,Nigeria
+2770,Ilobu,Nigeria
+2746,Ilorin,Nigeria
+2795,Inisa,Nigeria
+2802,Ise-Ekiti,Nigeria
+2766,Iseyin,Nigeria
+2752,Iwo,Nigeria
+2768,Jos,Nigeria
+2755,Kaduna,Nigeria
+2744,Kano,Nigeria
+2767,Katsina,Nigeria
+2783,Kumo,Nigeria
+2794,Lafia,Nigeria
+2741,Lagos,Nigeria
+2757,Maiduguri,Nigeria
+2793,Makurdi,Nigeria
+2789,Minna,Nigeria
+2756,Mushin,Nigeria
+2771,Offa,Nigeria
+2743,Ogbomosho,Nigeria
+2785,Oka-Akoko,Nigeria
+2778,Ondo,Nigeria
+2751,Onitsha,Nigeria
+2745,Oshogbo,Nigeria
+2774,Owo,Nigeria
+2763,Oyo,Nigeria
+2748,Port Harcourt,Nigeria
+2787,Sapele,Nigeria
+2796,Shagamu,Nigeria
+2776,Shaki,Nigeria
+2784,Shomolu,Nigeria
+2769,Sokoto,Nigeria
+2803,Ugep,Nigeria
+2790,Warri,Nigeria
+2749,Zaria,Nigeria
+2805,Alofi,Niue
+2806,Kingston,Norfolk Island
+2320,Chongjin,North Korea
+2326,Haeju,North Korea
+2319,Hamhung,North Korea
+2329,Hyesan,North Korea
+2330,Kaesong,North Korea
+2327,Kanggye,North Korea
+2328,Kimchaek,North Korea
+2321,Nampo,North Korea
+2324,Phyongsong,North Korea
+2318,Pyongyang,North Korea
+2325,Sariwon,North Korea
+2322,Sinuiju,North Korea
+2323,Wonsan,North Korea
+2913,Garapan,Northern Mariana Islands
+2808,Bergen,Norway
+2811,Bærum,Norway
+2807,Oslo,Norway
+2810,Stavanger,Norway
+2809,Trondheim,Norway
+2819,Bawshar,Oman
+2821,Masqat,Oman
+2818,Salala,Oman
+2820,Suhar,Oman
+2817,al-Sib,Oman
+2866,Abottabad,Pakistan
+2874,Ahmadpur East,Pakistan
+2863,Bahawalnagar,Pakistan
+2834,Bahawalpur,Pakistan
+2850,Chiniot,Pakistan
+2870,Chishtian Mandi,Pakistan
+2872,Dadu,Pakistan
+2871,Daska,Pakistan
+2846,Dera Ghazi Khan,Pakistan
+2878,Dera Ismail Khan,Pakistan
+2824,Faisalabad,Pakistan
+2862,Gojra,Pakistan
+2828,Gujranwala,Pakistan
+2839,Gujrat,Pakistan
+2858,Hafizabad,Pakistan
+2827,Hyderabad,Pakistan
+2831,Islamabad,Pakistan
+2855,Jacobabad,Pakistan
+2868,Jaranwala,Pakistan
+2836,Jhang,Pakistan
+2853,Jhelum,Pakistan
+2875,Kamalia,Pakistan
+2851,Kamoke,Pakistan
+2822,Karachi,Pakistan
+2841,Kasur,Pakistan
+2869,Khairpur,Pakistan
+2857,Khanewal,Pakistan
+2861,Khanpur,Pakistan
+2876,Khuzdar,Pakistan
+2859,Kohat,Pakistan
+2823,Lahore,Pakistan
+2838,Larkana,Pakistan
+2873,Mandi Bahauddin,Pakistan
+2852,Mandi Burewala,Pakistan
+2840,Mardan,Pakistan
+2849,Mingora,Pakistan
+2847,Mirpur Khas,Pakistan
+2826,Multan,Pakistan
+2864,Muridke,Pakistan
+2860,Muzaffargarh,Pakistan
+2848,Nawabshah,Pakistan
+2880,Nowshera,Pakistan
+2844,Okara,Pakistan
+2865,Pak Pattan,Pakistan
+2829,Peshawar,Pakistan
+2830,Quetta,Pakistan
+2842,Rahim Yar Khan,Pakistan
+2825,Rawalpindi,Pakistan
+2854,Sadiqabad,Pakistan
+2843,Sahiwal,Pakistan
+2832,Sargodha,Pakistan
+2837,Sheikhupura,Pakistan
+2856,Shikarpur,Pakistan
+2833,Sialkot,Pakistan
+2835,Sukkur,Pakistan
+2867,Tando Adam,Pakistan
+2877,Vihari,Pakistan
+2845,Wah,Pakistan
+2879,Wazirabad,Pakistan
+2881,Koror,Palau
+4074,Gaza,Palestine
+4076,Hebron,Palestine
+4077,Jabaliya,Palestine
+4075,Khan Yunis,Palestine
+4078,Nablus,Palestine
+4079,Rafah,Palestine
+2882,Ciudad de Panamá,Panama
+2883,San Miguelito,Panama
+2884,Port Moresby,Papua New Guinea
+2885,Asunción,Paraguay
+2886,Ciudad del Este,Paraguay
+2889,Fernando de la Mora,Paraguay
+2888,Lambaré,Paraguay
+2887,San Lorenzo,Paraguay
+2891,Arequipa,Peru
+2906,Ayacucho,Peru
+2908,Cajamarca,Peru
+2894,Callao,Peru
+2911,Castilla,Peru
+2893,Chiclayo,Peru
+2896,Chimbote,Peru
+2907,Chincha Alta,Peru
+2899,Cusco,Peru
+2897,Huancayo,Peru
+2905,Huánuco,Peru
+2902,Ica,Peru
+2895,Iquitos,Peru
+2904,Juliaca,Peru
+2890,Lima,Peru
+2898,Piura,Peru
+2900,Pucallpa,Peru
+2909,Puno,Peru
+2903,Sullana,Peru
+2901,Tacna,Peru
+2892,Trujillo,Peru
+2910,Ventanilla,Peru
+793,Angeles,Philippines
+774,Antipolo,Philippines
+877,Arayat,Philippines
+779,Bacolod,Philippines
+788,Bacoor,Philippines
+831,Bago,Philippines
+796,Baguio,Philippines
+847,Baliuag,Philippines
+797,Batangas,Philippines
+889,Bayambang,Philippines
+878,Bayawan (Tulong),Philippines
+891,Baybay,Philippines
+895,Bayugan,Philippines
+811,Binangonan,Philippines
+886,Bislig,Philippines
+806,Biñan,Philippines
+792,Butuan,Philippines
+801,Cabanatuan,Philippines
+869,Cabuyao,Philippines
+830,Cadiz,Philippines
+776,Cagayan de Oro,Philippines
+798,Cainta,Philippines
+790,Calamba,Philippines
+870,Calapan,Philippines
+827,Calbayog,Philippines
+899,Candelaria,Philippines
+892,Capas,Philippines
+873,Cauayan,Philippines
+884,Cavite,Philippines
+769,Cebu,Philippines
+852,Concepcion,Philippines
+817,Cotabato,Philippines
+838,Dagupan,Philippines
+885,Danao,Philippines
+880,Daraga (Locsin),Philippines
+782,Dasmariñas,Philippines
+768,Davao,Philippines
+842,Digos,Philippines
+883,Dipolog,Philippines
+875,Dumaguete,Philippines
+856,General Mariano Alvarez,Philippines
+780,General Santos,Philippines
+867,General Trias,Philippines
+874,Gingoog,Philippines
+888,Guagua,Philippines
+858,Hagonoy,Philippines
+846,Ilagan,Philippines
+789,Iligan,Philippines
+784,Iloilo,Philippines
+809,Imus,Philippines
+824,Kabankalan,Philippines
+767,Kalookan,Philippines
+879,Kidapawan,Philippines
+836,Koronadal,Philippines
+894,Laoag,Philippines
+804,Lapu-Lapu,Philippines
+773,Las Piñas,Philippines
+820,Legazpi,Philippines
+900,Ligao,Philippines
+803,Lipa,Philippines
+841,Lubao,Philippines
+808,Lucena,Philippines
+816,Mabalacat,Philippines
+778,Makati,Philippines
+786,Malabon,Philippines
+855,Malasiqui,Philippines
+844,Malaybalay,Philippines
+882,Malita,Philippines
+815,Malolos,Philippines
+896,Malungon,Philippines
+791,Mandaluyong,Philippines
+795,Mandaue,Philippines
+766,Manila,Philippines
+837,Marawi,Philippines
+781,Marikina,Philippines
+881,Marilao,Philippines
+871,Mati,Philippines
+864,Mexico,Philippines
+818,Meycauayan,Philippines
+872,Midsayap,Philippines
+783,Muntinlupa,Philippines
+833,Naga,Philippines
+890,Nasugbu,Philippines
+800,Navotas,Philippines
+810,Olongapo,Philippines
+822,Ormoc,Philippines
+863,Ozamis,Philippines
+829,Pagadian,Philippines
+835,Panabo,Philippines
+777,Parañaque,Philippines
+785,Pasay,Philippines
+771,Pasig,Philippines
+860,Polomolok,Philippines
+819,Puerto Princesa,Philippines
+765,Quezon,Philippines
+853,Rodriguez (Montalban),Philippines
+840,Roxas,Philippines
+839,Sagay,Philippines
+823,San Carlos,Philippines
+849,San Carlos,Philippines
+802,San Fernando,Philippines
+876,San Fernando,Philippines
+859,San Jose,Philippines
+865,San Jose,Philippines
+787,San José del Monte,Philippines
+850,San Juan del Monte,Philippines
+834,San Mateo,Philippines
+843,San Miguel,Philippines
+805,San Pablo,Philippines
+799,San Pedro,Philippines
+897,Santa Cruz,Philippines
+828,Santa Maria,Philippines
+812,Santa Rosa,Philippines
+861,Santiago,Philippines
+854,Sariaya,Philippines
+821,Silang,Philippines
+866,Silay,Philippines
+898,Sorsogon,Philippines
+893,Sultan Kudarat,Philippines
+848,Surigao,Philippines
+868,Tabaco,Philippines
+814,Tacloban,Philippines
+775,Taguig,Philippines
+813,Tagum,Philippines
+887,Talavera,Philippines
+825,Talisay,Philippines
+851,Tanauan,Philippines
+862,Tanza,Philippines
+794,Tarlac,Philippines
+807,Taytay,Philippines
+832,Toledo,Philippines
+845,Tuguegarao,Philippines
+857,Urdaneta,Philippines
+826,Valencia,Philippines
+772,Valenzuela,Philippines
+770,Zamboanga,Philippines
+2912,Adamstown,Pitcairn
+2938,Bialystok,Poland
+2948,Bielsko-Biala,Poland
+2935,Bydgoszcz,Poland
+2946,Bytom,Poland
+2961,Chorzów,Poland
+2939,Czestochowa,Poland
+2955,Dabrowa Górnicza,Poland
+2957,Elblag,Poland
+2933,Gdansk,Poland
+2940,Gdynia,Poland
+2944,Gliwice,Poland
+2959,Gorzów Wielkopolski,Poland
+2967,Grudziadz,Poland
+2969,Jastrzebie-Zdrój,Poland
+2970,Jaworzno,Poland
+2971,Jelenia Góra,Poland
+2966,Kalisz,Poland
+2937,Katowice,Poland
+2943,Kielce,Poland
+2964,Koszalin,Poland
+2930,Kraków,Poland
+2965,Legnica,Poland
+2936,Lublin,Poland
+2929,Lódz,Poland
+2949,Olsztyn,Poland
+2958,Opole,Poland
+2956,Plock,Poland
+2932,Poznan,Poland
+2942,Radom,Poland
+2951,Ruda Slaska,Poland
+2952,Rybnik,Poland
+2950,Rzeszów,Poland
+2968,Slupsk,Poland
+2941,Sosnowiec,Poland
+2934,Szczecin,Poland
+2962,Tarnów,Poland
+2945,Torun,Poland
+2954,Tychy,Poland
+2953,Walbrzych,Poland
+2928,Warszawa,Poland
+2960,Wloclawek,Poland
+2931,Wroclaw,Poland
+2947,Zabrze,Poland
+2963,Zielona Góra,Poland
+2916,Amadora,Portugal
+2918,Braga,Portugal
+2917,Coímbra,Portugal
+2914,Lisboa,Portugal
+2915,Porto,Portugal
+2924,Arecibo,Puerto Rico
+2920,Bayamón,Puerto Rico
+2923,Caguas,Puerto Rico
+2922,Carolina,Puerto Rico
+2925,Guaynabo,Puerto Rico
+2926,Mayagüez,Puerto Rico
+2921,Ponce,Puerto Rico
+2919,San Juan,Puerto Rico
+2927,Toa Baja,Puerto Rico
+2973,Doha,Qatar
+3031,Arad,Romania
+3029,Bacau,Romania
+3034,Baia Mare,Romania
+3037,Botosani,Romania
+3027,Braila,Romania
+3024,Brasov,Romania
+3018,Bucuresti,Romania
+3035,Buzau,Romania
+3021,Cluj-Napoca,Romania
+3020,Constanta,Romania
+3025,Craiova,Romania
+3041,Drobeta-Turnu Severin,Romania
+3043,Focsani,Romania
+3022,Galati,Romania
+3019,Iasi,Romania
+3028,Oradea,Romania
+3038,Piatra Neamt,Romania
+3030,Pitesti,Romania
+3026,Ploiesti,Romania
+3046,Resita,Romania
+3039,Râmnicu Vâlcea,Romania
+3036,Satu Mare,Romania
+3032,Sibiu,Romania
+3040,Suceava,Romania
+3023,Timisoara,Romania
+3045,Tulcea,Romania
+3042,Târgoviste,Romania
+3044,Târgu Jiu,Romania
+3033,Târgu Mures,Romania
+3683,Abakan,Russian Federation
+3699,Almetjevsk,Russian Federation
+3654,Angarsk,Russian Federation
+3757,Anzero-Sudzensk,Russian Federation
+3628,Arkangeli,Russian Federation
+3686,Armavir,Russian Federation
+3727,Arzamas,Russian Federation
+3614,Astrahan,Russian Federation
+3714,Atšinsk,Russian Federation
+3668,Balakovo,Russian Federation
+3704,Balašiha,Russian Federation
+3754,Balašov,Russian Federation
+3604,Barnaul,Russian Federation
+3752,Bataisk,Russian Federation
+3633,Belgorod,Russian Federation
+3680,Berezniki,Russian Federation
+3662,Bijsk,Russian Federation
+3664,Blagoveštšensk,Russian Federation
+3649,Bratsk,Russian Federation
+3619,Brjansk,Russian Federation
+3758,Bugulma,Russian Federation
+3763,Derbent,Russian Federation
+3701,Dimitrovgrad,Russian Federation
+3650,Dzerzinsk,Russian Federation
+3695,Elektrostal,Russian Federation
+3739,Elista,Russian Federation
+3676,Engels,Russian Federation
+3732,Glazov,Russian Federation
+3678,Grozny,Russian Federation
+3601,Habarovsk,Russian Federation
+3703,Himki,Russian Federation
+3603,Irkutsk,Russian Federation
+3617,Ivanovo,Russian Federation
+3598,Izevsk,Russian Federation
+3672,Jakutsk,Russian Federation
+3600,Jaroslavl,Russian Federation
+3584,Jekaterinburg,Russian Federation
+3718,Jelets,Russian Federation
+3749,Jessentuki,Russian Federation
+3655,Joškar-Ola,Russian Federation
+3681,Juzno-Sahalinsk,Russian Federation
+3623,Kaliningrad,Russian Federation
+3634,Kaluga,Russian Federation
+3675,Kamensk-Uralski,Russian Federation
+3711,Kamyšin,Russian Federation
+3731,Kansk,Russian Federation
+3587,Kazan,Russian Federation
+3613,Kemerovo,Russian Federation
+3746,Kinešma,Russian Federation
+3616,Kirov,Russian Federation
+3764,Kirovo-Tšepetsk,Russian Federation
+3728,Kiseljovsk,Russian Federation
+3717,Kislovodsk,Russian Federation
+3766,Klin,Russian Federation
+3694,Kolomna,Russian Federation
+3697,Kolpino,Russian Federation
+3644,Komsomolsk-na-Amure,Russian Federation
+3707,Korolev,Russian Federation
+3645,Kostroma,Russian Federation
+3689,Kovrov,Russian Federation
+3599,Krasnodar,Russian Federation
+3765,Krasnogorsk,Russian Federation
+3594,Krasnojarsk,Russian Federation
+3627,Kurgan,Russian Federation
+3621,Kursk,Russian Federation
+3747,Kuznetsk,Russian Federation
+3742,Kyzyl,Russian Federation
+3724,Leninsk-Kuznetski,Russian Federation
+3609,Lipetsk,Russian Federation
+3687,Ljubertsy,Russian Federation
+3715,Magadan,Russian Federation
+3622,Magnitogorsk,Russian Federation
+3636,Mahatškala,Russian Federation
+3684,Maikop,Russian Federation
+3737,Mezduretšensk,Russian Federation
+3685,Miass,Russian Federation
+3716,Mitšurinsk,Russian Federation
+3580,Moscow,Russian Federation
+3625,Murmansk,Russian Federation
+3696,Murom,Russian Federation
+3693,Mytištši,Russian Federation
+3610,Nabereznyje Tšelny,Russian Federation
+3690,Nahodka,Russian Federation
+3659,Naltšik,Russian Federation
+3751,Neftejugansk,Russian Federation
+3723,Neftekamsk,Russian Federation
+3705,Nevinnomyssk,Russian Federation
+3663,Niznekamsk,Russian Federation
+3658,Niznevartovsk,Russian Federation
+3583,Nizni Novgorod,Russian Federation
+3624,Nizni Tagil,Russian Federation
+3720,Noginsk,Russian Federation
+3753,Nojabrsk,Russian Federation
+3698,Norilsk,Russian Federation
+3722,Novokuibyševsk,Russian Federation
+3605,Novokuznetsk,Russian Federation
+3700,Novomoskovsk,Russian Federation
+3669,Novorossijsk,Russian Federation
+3582,Novosibirsk,Russian Federation
+3729,Novotroitsk,Russian Federation
+3712,Novotšeboksarsk,Russian Federation
+3679,Novotšerkassk,Russian Federation
+3760,Novouralsk,Russian Federation
+3740,Novošahtinsk,Russian Federation
+3768,Novyi Urengoi,Russian Federation
+3730,Obninsk,Russian Federation
+3709,Odintsovo,Russian Federation
+3725,Oktjabrski,Russian Federation
+3586,Omsk,Russian Federation
+3710,Orehovo-Zujevo,Russian Federation
+3608,Orenburg,Russian Federation
+3631,Orjol,Russian Federation
+3652,Orsk,Russian Federation
+3606,Penza,Russian Federation
+3591,Perm,Russian Federation
+3702,Pervouralsk,Russian Federation
+3674,Petropavlovsk-Kamtšatski,Russian Federation
+3648,Petroskoi,Russian Federation
+3670,Pihkova,Russian Federation
+3706,Pjatigorsk,Russian Federation
+3673,Podolsk,Russian Federation
+3657,Prokopjevsk,Russian Federation
+3761,Puškin,Russian Federation
+3607,Rjazan,Russian Federation
+3590,Rostov-na-Donu,Russian Federation
+3688,Rubtsovsk,Russian Federation
+3656,Rybinsk,Russian Federation
+3692,Salavat,Russian Federation
+3585,Samara,Russian Federation
+3638,Saransk,Russian Federation
+3734,Sarapul,Russian Federation
+3595,Saratov,Russian Federation
+3726,Sergijev Posad,Russian Federation
+3743,Serov,Russian Federation
+3708,Serpuhov,Russian Federation
+3661,Severodvinsk,Russian Federation
+3719,Seversk,Russian Federation
+3630,Smolensk,Russian Federation
+3733,Solikamsk,Russian Federation
+3629,Sotši,Russian Federation
+3581,St Petersburg,Russian Federation
+3666,Staryi Oskol,Russian Federation
+3632,Stavropol,Russian Federation
+3653,Sterlitamak,Russian Federation
+3651,Surgut,Russian Federation
+3660,Syktyvkar,Russian Federation
+3677,Syzran,Russian Federation
+3647,Taganrog,Russian Federation
+3639,Tambov,Russian Federation
+3612,Tjumen,Russian Federation
+3750,Tobolsk,Russian Federation
+3596,Toljatti,Russian Federation
+3615,Tomsk,Russian Federation
+3611,Tula,Russian Federation
+3620,Tver,Russian Federation
+3767,Tšaikovski,Russian Federation
+3618,Tšeboksary,Russian Federation
+3589,Tšeljabinsk,Russian Federation
+3637,Tšerepovets,Russian Federation
+3713,Tšerkessk,Russian Federation
+3641,Tšita,Russian Federation
+3588,Ufa,Russian Federation
+3748,Uhta,Russian Federation
+3626,Ulan-Ude,Russian Federation
+3597,Uljanovsk,Russian Federation
+3738,Usolje-Sibirskoje,Russian Federation
+3691,Ussurijsk,Russian Federation
+3735,Ust-Ilimsk,Russian Federation
+3643,Veliki Novgorod,Russian Federation
+3721,Velikije Luki,Russian Federation
+3640,Vladikavkaz,Russian Federation
+3635,Vladimir,Russian Federation
+3602,Vladivostok,Russian Federation
+3682,Volgodonsk,Russian Federation
+3592,Volgograd,Russian Federation
+3642,Vologda,Russian Federation
+3646,Volzski,Russian Federation
+3762,Vorkuta,Russian Federation
+3593,Voronez,Russian Federation
+3741,Votkinsk,Russian Federation
+3744,Zelenodolsk,Russian Federation
+3667,Zelenograd,Russian Federation
+3745,Zeleznodoroznyi,Russian Federation
+3755,Zeleznogorsk,Russian Federation
+3759,Zeleznogorsk,Russian Federation
+3671,Zlatoust,Russian Federation
+3756,Zukovski,Russian Federation
+3665,Šahty,Russian Federation
+3736,Štšolkovo,Russian Federation
+3047,Kigali,Rwanda
+3017,Saint-Denis,Réunion
+3063,Jamestown,Saint Helena
+3064,Basseterre,Saint Kitts and Nevis
+3065,Castries,Saint Lucia
+3067,Saint-Pierre,Saint Pierre and Miquelon
+3066,Kingstown,Saint Vincent and the Grenadines
+3169,Apia,Samoa
+3171,San Marino,San Marino
+3170,Serravalle,San Marino
+3172,São Tomé,Sao Tome and Principe
+3191,Abha,Saudi Arabia
+3192,Ara´ar,Saudi Arabia
+3180,Burayda,Saudi Arabia
+3188,Hafar al-Batin,Saudi Arabia
+3184,Hail,Saudi Arabia
+3174,Jedda,Saudi Arabia
+3187,Jubayl,Saudi Arabia
+3183,Khamis Mushayt,Saudi Arabia
+3176,Medina,Saudi Arabia
+3175,Mekka,Saudi Arabia
+3196,Najran,Saudi Arabia
+3173,Riyadh,Saudi Arabia
+3179,Tabuk,Saudi Arabia
+3195,Unayza,Saudi Arabia
+3190,Yanbu,Saudi Arabia
+3177,al-Dammam,Saudi Arabia
+3194,al-Hawiya,Saudi Arabia
+3181,al-Hufuf,Saudi Arabia
+3185,al-Kharj,Saudi Arabia
+3186,al-Khubar,Saudi Arabia
+3182,al-Mubarraz,Saudi Arabia
+3193,al-Qatif,Saudi Arabia
+3178,al-Taif,Saudi Arabia
+3189,al-Tuqba,Saudi Arabia
+3198,Dakar,Senegal
+3205,Diourbel,Senegal
+3200,Kaolack,Senegal
+3204,Mbour,Senegal
+3197,Pikine,Senegal
+3202,Rufisque,Senegal
+3203,Saint-Louis,Senegal
+3199,Thiès,Senegal
+3201,Ziguinchor,Senegal
+3206,Victoria,Seychelles
+3207,Freetown,Sierra Leone
+3208,Singapore,Singapore
+3209,Bratislava,Slovakia
+3210,Košice,Slovakia
+3211,Prešov,Slovakia
+3212,Ljubljana,Slovenia
+3213,Maribor,Slovenia
+3161,Honiara,Solomon Islands
+3215,Hargeysa,Somalia
+3216,Kismaayo,Somalia
+3214,Mogadishu,Somalia
+721,Alberton,South Africa
+724,Benoni,South Africa
+727,Bloemfontein,South Africa
+731,Boksburg,South Africa
+742,Botshabelo,South Africa
+743,Brakpan,South Africa
+712,Cape Town,South Africa
+739,Chatsworth,South Africa
+718,Durban,South Africa
+735,East London,South Africa
+754,George,South Africa
+746,Germiston,South Africa
+717,Inanda,South Africa
+714,Johannesburg,South Africa
+720,Kempton Park,South Africa
+737,Kimberley,South Africa
+732,Klerksdorp,South Africa
+741,Krugersdorp,South Africa
+755,Ladysmith,South Africa
+740,Mdantsane,South Africa
+734,Newcastle,South Africa
+753,Nigel,South Africa
+745,Oberholzer,South Africa
+750,Paarl,South Africa
+723,Pietermaritzburg,South Africa
+722,Pinetown,South Africa
+715,Port Elizabeth,South Africa
+751,Potchefstroom,South Africa
+716,Pretoria,South Africa
+725,Randburg,South Africa
+749,Randfontein,South Africa
+730,Roodepoort,South Africa
+752,Rustenburg,South Africa
+733,Soshanguve,South Africa
+713,Soweto,South Africa
+747,Springs,South Africa
+738,Uitenhage,South Africa
+726,Umlazi,South Africa
+719,Vanderbijlpark,South Africa
+728,Vereeniging,South Africa
+736,Welkom,South Africa
+748,Westonaria,South Africa
+744,Witbank,South Africa
+729,Wonderboom,South Africa
+2369,Andong,South Korea
+2345,Ansan,South Korea
+2341,Anyang,South Korea
+2375,Asan,South Korea
+2347,Chang-won,South Korea
+2381,Chechon,South Korea
+2358,Cheju,South Korea
+2387,Chinhae,South Korea
+2351,Chinju,South Korea
+2350,Chonan,South Korea
+2380,Chong-up,South Korea
+2343,Chongju,South Korea
+2342,Chonju,South Korea
+2365,Chunchon,South Korea
+2368,Chungju,South Korea
+2392,Hanam,South Korea
+2374,Ichon,South Korea
+2352,Iksan,South Korea
+2333,Inchon,South Korea
+2367,Kangnung,South Korea
+2377,Kimchon,South Korea
+2359,Kimhae,South Korea
+2393,Kimje,South Korea
+2376,Koje,South Korea
+2385,Kongju,South Korea
+2344,Koyang,South Korea
+2354,Kumi,South Korea
+2364,Kunpo,South Korea
+2357,Kunsan,South Korea
+2379,Kuri,South Korea
+2390,Kwang-yang,South Korea
+2336,Kwangju,South Korea
+2349,Kwangmyong,South Korea
+2356,Kyongju,South Korea
+2371,Kyongsan,South Korea
+2348,Masan,South Korea
+2391,Miryang,South Korea
+2361,Mokpo,South Korea
+2400,Mun-gyong,South Korea
+2397,Naju,South Korea
+2398,Namwon,South Korea
+2366,Namyangju,South Korea
+2378,Nonsan,South Korea
+2372,Paju,South Korea
+2346,Pohang,South Korea
+2389,Poryong,South Korea
+2339,Puchon,South Korea
+2332,Pusan,South Korea
+2353,Pyongtaek,South Korea
+2395,Sachon,South Korea
+2388,Sangju,South Korea
+2331,Seoul,South Korea
+2383,Shihung,South Korea
+2338,Songnam,South Korea
+2382,Sosan,South Korea
+2360,Sunchon,South Korea
+2340,Suwon,South Korea
+2334,Taegu,South Korea
+2335,Taejon,South Korea
+2384,Tong-yong,South Korea
+2399,Tonghae,South Korea
+2355,Uijongbu,South Korea
+2396,Uiwang,South Korea
+2337,Ulsan,South Korea
+2363,Wonju,South Korea
+2373,Yangsan,South Korea
+2362,Yong-in,South Korea
+2394,Yongchon,South Korea
+2386,Yongju,South Korea
+2370,Yosu,South Korea
+670,A Coruña (La Coruña),Spain
+690,Albacete,Spain
+687,Alcalá de Henares,Spain
+693,Alcorcón,Spain
+706,Algeciras,Spain
+666,Alicante [Alacant],Spain
+685,Almería,Spain
+697,Badajoz,Spain
+673,Badalona,Spain
+708,Barakaldo,Spain
+654,Barcelona,Spain
+659,Bilbao,Spain
+688,Burgos,Spain
+682,Cartagena,Spain
+696,Castellón de la Plana [Castell,Spain
+692,Cádiz,Spain
+664,Córdoba,Spain
+681,Donostia-San Sebastián,Spain
+709,Dos Hermanas,Spain
+676,Elche [Elx],Spain
+684,Fuenlabrada,Spain
+691,Getafe,Spain
+667,Gijón,Spain
+669,Granada,Spain
+694,Huelva,Spain
+703,Jaén,Spain
+679,Jerez de la Frontera,Spain
+660,Las Palmas de Gran Canaria,Spain
+683,Leganés,Spain
+695,León,Spain
+702,Lleida (Lérida),Spain
+699,Logroño,Spain
+668,L´Hospitalet de Llobregat,Spain
+653,Madrid,Spain
+707,Marbella,Spain
+705,Mataró,Spain
+661,Murcia,Spain
+658,Málaga,Spain
+675,Móstoles,Spain
+704,Ourense (Orense),Spain
+674,Oviedo,Spain
+662,Palma de Mallorca,Spain
+680,Pamplona [Iruña],Spain
+677,Sabadell,Spain
+689,Salamanca,Spain
+700,Santa Coloma de Gramenet,Spain
+672,Santa Cruz de Tenerife,Spain
+678,Santander,Spain
+710,Santiago de Compostela,Spain
+656,Sevilla,Spain
+701,Tarragona,Spain
+686,Terrassa,Spain
+711,Torrejón de Ardoz,Spain
+655,Valencia,Spain
+663,Valladolid,Spain
+665,Vigo,Spain
+671,Vitoria-Gasteiz,Spain
+657,Zaragoza,Spain
+698,[San Cristóbal de] la Laguna,Spain
+3217,Colombo,Sri Lanka
+3218,Dehiwala,Sri Lanka
+3220,Jaffna,Sri Lanka
+3221,Kandy,Sri Lanka
+3219,Moratuwa,Sri Lanka
+3223,Negombo,Sri Lanka
+3222,Sri Jayawardenepura Kotte,Sri Lanka
+3235,Juba,Sudan
+3228,Kassala,Sudan
+3225,Khartum,Sudan
+3233,Kusti,Sudan
+3230,Nyala,Sudan
+3229,Obeid,Sudan
+3224,Omdurman,Sudan
+3227,Port Sudan,Sudan
+3226,Sharq al-Nil,Sudan
+3231,Wad Madani,Sudan
+3234,al-Fashir,Sudan
+3232,al-Qadarif,Sudan
+3243,Paramaribo,Suriname
+938,Longyearbyen,Svalbard and Jan Mayen
+3244,Mbabane,Swaziland
+3060,Borås,Sweden
+3049,Gothenburg [Göteborg],Sweden
+3062,Gävle,Sweden
+3056,Helsingborg,Sweden
+3057,Jönköping,Sweden
+3052,Linköping,Sweden
+3059,Lund,Sweden
+3050,Malmö,Sweden
+3055,Norrköping,Sweden
+3048,Stockholm,Sweden
+3061,Sundsvall,Sweden
+3058,Umeå,Sweden
+3051,Uppsala,Sweden
+3053,Västerås,Sweden
+3054,Örebro,Sweden
+3247,Basel,Switzerland
+3248,Bern,Switzerland
+3246,Geneve,Switzerland
+3249,Lausanne,Switzerland
+3245,Zürich,Switzerland
+3251,Aleppo,Syria
+3250,Damascus,Syria
+3256,Dayr al-Zawr,Syria
+3258,Duma,Syria
+3253,Hama,Syria
+3252,Hims,Syria
+3260,Idlib,Syria
+3257,Jaramana,Syria
+3254,Latakia,Syria
+3255,al-Qamishliya,Syria
+3259,al-Raqqa,Syria
+3278,Changhwa,Taiwan
+3276,Chiayi,Taiwan
+3268,Chungho,Taiwan
+3273,Chungli,Taiwan
+3274,Fengshan,Taiwan
+3287,Fengyuan,Taiwan
+3289,Hsichuh,Taiwan
+3272,Hsinchu,Taiwan
+3271,Hsinchuang,Taiwan
+3277,Hsintien,Taiwan
+3297,Hualien,Taiwan
+3303,Ilan,Taiwan
+3302,Kangshan,Taiwan
+3264,Kaohsiung,Taiwan
+3269,Keelung (Chilung),Taiwan
+3294,Kueishan,Taiwan
+3288,Luchou,Taiwan
+3299,Lungtan,Taiwan
+3304,Miaoli,Taiwan
+3298,Nantou,Taiwan
+3267,Panchiao,Taiwan
+3286,Pate,Taiwan
+3283,Pingchen,Taiwan
+3281,Pingtung,Taiwan
+3270,Sanchung,Taiwan
+3290,Shulin,Taiwan
+3265,Taichung,Taiwan
+3266,Tainan,Taiwan
+3263,Taipei,Taiwan
+3285,Taiping,Taiwan
+3296,Taitung,Taiwan
+3284,Tali,Taiwan
+3293,Taliao,Taiwan
+3295,Tanshui,Taiwan
+3275,Taoyuan,Taiwan
+3300,Touliu,Taiwan
+3301,Tsaotun,Taiwan
+3280,Tucheng,Taiwan
+3292,Yangmei,Taiwan
+3291,Yuanlin,Taiwan
+3279,Yungho,Taiwan
+3282,Yungkang,Taiwan
+3261,Dushanbe,Tajikistan
+3262,Khujand,Tajikistan
+3312,Arusha,Tanzania
+3305,Dar es Salaam,Tanzania
+3306,Dodoma,Tanzania
+3310,Mbeya,Tanzania
+3311,Morogoro,Tanzania
+3313,Moshi,Tanzania
+3307,Mwanza,Tanzania
+3314,Tabora,Tanzania
+3309,Tanga,Tanzania
+3308,Zanzibar,Tanzania
+3320,Bangkok,Thailand
+3323,Chiang Mai,Thailand
+3325,Hat Yai,Thailand
+3326,Khon Kaen,Thailand
+3331,Nakhon Pathom,Thailand
+3322,Nakhon Ratchasima,Thailand
+3328,Nakhon Sawan,Thailand
+3321,Nonthaburi,Thailand
+3327,Pak Kret,Thailand
+3330,Songkhla,Thailand
+3329,Ubon Ratchathani,Thailand
+3324,Udon Thani,Thailand
+3332,Lomé,Togo
+3333,Fakaofo,Tokelau
+3334,Nuku´alofa,Tonga
+3335,Chaguanas,Trinidad and Tobago
+3336,Port-of-Spain,Trinidad and Tobago
+3351,Ariana,Tunisia
+3355,Biserta,Tunisia
+3352,Ettadhamen,Tunisia
+3356,Gabès,Tunisia
+3354,Kairouan,Tunisia
+3350,Sfax,Tunisia
+3353,Sousse,Tunisia
+3349,Tunis,Tunisia
+3360,Adana,Turkey
+3392,Adiyaman,Turkey
+3409,Afyon,Turkey
+3410,Aksaray,Turkey
+3402,Alanya,Turkey
+3358,Ankara,Turkey
+3365,Antalya,Turkey
+3395,Aydin,Turkey
+3384,Balikesir,Turkey
+3418,Bandirma,Turkey
+3383,Batman,Turkey
+3413,Bismil,Turkey
+3361,Bursa,Turkey
+3411,Ceyhan,Turkey
+3373,Denizli,Turkey
+3366,Diyarbakir,Turkey
+3397,Edirne,Turkey
+3378,Elâzig,Turkey
+3412,Erzincan,Turkey
+3375,Erzurum,Turkey
+3368,Eskisehir,Turkey
+3362,Gaziantep,Turkey
+3372,Gebze,Turkey
+3390,Hatay (Antakya),Turkey
+3417,Inegöl,Turkey
+3386,Iskenderun,Turkey
+3399,Isparta,Turkey
+3357,Istanbul,Turkey
+3359,Izmir,Turkey
+3381,Izmit (Kocaeli),Turkey
+3377,Kahramanmaras,Turkey
+3400,Karabük,Turkey
+3408,Karaman,Turkey
+3416,Kars,Turkey
+3367,Kayseri,Turkey
+3401,Kilis,Turkey
+3391,Kirikkale,Turkey
+3403,Kiziltepe,Turkey
+3363,Konya,Turkey
+3389,Kütahya,Turkey
+3371,Malatya,Turkey
+3382,Manisa,Turkey
+3364,Mersin (Içel),Turkey
+3414,Nazilli,Turkey
+3394,Ordu,Turkey
+3387,Osmaniye,Turkey
+3385,Sakarya (Adapazari),Turkey
+3370,Samsun,Turkey
+3369,Sanliurfa,Turkey
+3405,Siirt,Turkey
+3374,Sivas,Turkey
+3380,Sultanbeyli,Turkey
+3376,Tarsus,Turkey
+3407,Tekirdag,Turkey
+3415,Tokat,Turkey
+3393,Trabzon,Turkey
+3396,Usak,Turkey
+3379,Van,Turkey
+3406,Viransehir,Turkey
+3404,Zonguldak,Turkey
+3398,Çorlu,Turkey
+3388,Çorum,Turkey
+3419,Ashgabat,Turkmenistan
+3420,Chärjew,Turkmenistan
+3421,Dashhowuz,Turkmenistan
+3422,Mary,Turkmenistan
+3423,Cockburn Town,Turks and Caicos Islands
+3424,Funafuti,Tuvalu
+3425,Kampala,Uganda
+3467,Altševsk,Ukraine
+3462,Berdjansk,Ukraine
+3477,Berdytšiv,Ukraine
+3457,Bila Tserkva,Ukraine
+3481,Brovary,Ukraine
+3448,Dniprodzerzynsk,Ukraine
+3428,Dnipropetrovsk,Ukraine
+3429,Donetsk,Ukraine
+3445,Gorlivka,Ukraine
+3427,Harkova [Harkiv],Ukraine
+3439,Herson,Ukraine
+3450,Hmelnytskyi,Ukraine
+3454,Ivano-Frankivsk,Ukraine
+3478,Izmajil,Ukraine
+3471,Jenakijeve,Ukraine
+3469,Jevpatorija,Ukraine
+3470,Kamjanets-Podilskyi,Ukraine
+3460,Kertš,Ukraine
+3449,Kirovograd,Ukraine
+3475,Konotop,Ukraine
+3476,Kostjantynivka,Ukraine
+3458,Kramatorsk,Ukraine
+3472,Krasnyi Lutš,Ukraine
+3453,Krementšuk,Ukraine
+3433,Kryvyi Rig,Ukraine
+3426,Kyiv,Ukraine
+3436,Lugansk,Ukraine
+3456,Lutsk,Ukraine
+3432,Lviv,Ukraine
+3468,Lysytšansk,Ukraine
+3438,Makijivka,Ukraine
+3435,Mariupol,Ukraine
+3459,Melitopol,Ukraine
+3482,Mukatševe,Ukraine
+3434,Mykolajiv,Ukraine
+3461,Nikopol,Ukraine
+3430,Odesa,Ukraine
+3474,Oleksandrija,Ukraine
+3463,Pavlograd,Ukraine
+3442,Pultava [Poltava],Ukraine
+3452,Rivne,Ukraine
+3440,Sevastopol,Ukraine
+3441,Simferopol,Ukraine
+3464,Sjeverodonetsk,Ukraine
+3465,Slovjansk,Ukraine
+3473,Stahanov,Ukraine
+3447,Sumy,Ukraine
+3455,Ternopil,Ukraine
+3444,Tšerkasy,Ukraine
+3443,Tšernigiv,Ukraine
+3451,Tšernivtsi,Ukraine
+3480,Uman,Ukraine
+3466,Uzgorod,Ukraine
+3437,Vinnytsja,Ukraine
+3431,Zaporizzja,Ukraine
+3446,Zytomyr,Ukraine
+3479,Šostka,Ukraine
+65,Abu Dhabi,United Arab Emirates
+68,Ajman,United Arab Emirates
+64,Dubai,United Arab Emirates
+66,Sharja,United Arab Emirates
+67,al-Ayn,United Arab Emirates
+478,Aberdeen,United Kingdom
+518,Basildon,United Kingdom
+469,Belfast,United Kingdom
+526,Birkenhead,United Kingdom
+457,Birmingham,United Kingdom
+501,Blackburn,United Kingdom
+491,Blackpool,United Kingdom
+500,Bolton,United Kingdom
+488,Bournemouth,United Kingdom
+468,Bradford,United Kingdom
+490,Brighton,United Kingdom
+464,Bristol,United Kingdom
+507,Cambridge,United Kingdom
+465,Cardiff,United Kingdom
+520,Chelmsford,United Kingdom
+512,Cheltenham,United Kingdom
+521,Colchester,United Kingdom
+466,Coventry,United Kingdom
+522,Crawley,United Kingdom
+475,Derby,United Kingdom
+536,Douglas,United Kingdom
+480,Dudley,United Kingdom
+492,Dundee,United Kingdom
+533,Eastbourne,United Kingdom
+460,Edinburgh,United Kingdom
+511,Exeter,United Kingdom
+523,Gillingham,United Kingdom
+458,Glasgow,United Kingdom
+513,Gloucester,United Kingdom
+534,Grimsby,United Kingdom
+529,Halifax,United Kingdom
+528,Hartlepool,United Kingdom
+497,Huddersfield,United Kingdom
+509,Ipswich,United Kingdom
+471,Kingston upon Hull,United Kingdom
+463,Leeds,United Kingdom
+467,Leicester,United Kingdom
+459,Liverpool,United Kingdom
+456,London,United Kingdom
+484,Luton,United Kingdom
+532,Maidstone,United Kingdom
+462,Manchester,United Kingdom
+496,Middlesbrough,United Kingdom
+482,Newcastle upon Tyne,United Kingdom
+502,Newport,United Kingdom
+479,Northampton,United Kingdom
+505,Norwich,United Kingdom
+470,Nottingham,United Kingdom
+495,Oldbury/Smethwick (Warley),United Kingdom
+517,Oldham,United Kingdom
+498,Oxford,United Kingdom
+489,Peterborough,United Kingdom
+472,Plymouth,United Kingdom
+499,Poole,United Kingdom
+481,Portsmouth,United Kingdom
+503,Preston,United Kingdom
+494,Reading,United Kingdom
+525,Rochdale,United Kingdom
+506,Rotherham,United Kingdom
+514,Saint Helens,United Kingdom
+535,Saint Helier,United Kingdom
+461,Sheffield,United Kingdom
+510,Slough,United Kingdom
+524,Solihull,United Kingdom
+477,Southampton,United Kingdom
+486,Southend-on-Sea,United Kingdom
+531,Southport,United Kingdom
+504,Stockport,United Kingdom
+473,Stoke-on-Trent,United Kingdom
+483,Sunderland,United Kingdom
+515,Sutton Coldfield,United Kingdom
+476,Swansea,United Kingdom
+485,Swindon,United Kingdom
+487,Walsall,United Kingdom
+508,Watford,United Kingdom
+493,West Bromwich,United Kingdom
+530,Woking/Byfleet,United Kingdom
+474,Wolverhampton,United Kingdom
+527,Worcester,United Kingdom
+519,Worthing,United Kingdom
+516,York,United Kingdom
+3989,Abilene,United States
+3873,Akron,United States
+4048,Albany,United States
+3827,Albuquerque,United States
+3960,Alexandria,United States
+4012,Allentown,United States
+3911,Amarillo,United States
+3847,Anaheim,United States
+3857,Anchorage,United States
+3991,Ann Arbor,United States
+4055,Arden-Arcade,United States
+3845,Arlington,United States
+3909,Arlington,United States
+4028,Arvada,United States
+4031,Athens-Clarke County,United States
+3831,Atlanta,United States
+3881,Augusta-Richmond County,United States
+3853,Aurora,United States
+3941,Aurora,United States
+3808,Austin,United States
+3861,Bakersfield,United States
+3809,Baltimore,United States
+3866,Baton Rouge,United States
+3992,Beaumont,United States
+4003,Bellevue,United States
+4024,Berkeley,United States
+4051,Billings,United States
+3863,Birmingham,United States
+3898,Boise City,United States
+3812,Boston,United States
+4058,Boulder,United States
+3946,Bridgeport,United States
+4049,Brockton,United States
+3945,Brownsville,United States
+3850,Buffalo,United States
+4037,Burbank,United States
+4032,Cambridge,United States
+4027,Cape Coral,United States
+4002,Carrollton,United States
+4065,Carson,United States
+4059,Cary,United States
+3977,Cedar Rapids,United States
+3906,Chandler,United States
+4066,Charleston,United States
+3818,Charlotte,United States
+3922,Chattanooga,United States
+3883,Chesapeake,United States
+3795,Chicago,United States
+3913,Chula Vista,United States
+3846,Cincinnati,United States
+4021,Citrus Heights,United States
+4005,Clarksville,United States
+4038,Clearwater,United States
+3825,Cleveland,United States
+3840,Colorado Springs,United States
+3987,Columbia,United States
+3807,Columbus,United States
+3896,Columbus,United States
+4052,Compton,United States
+3973,Concord,United States
+3982,Coral Springs,United States
+3965,Corona,United States
+3852,Corpus Christi,United States
+4006,Costa Mesa,United States
+3800,Dallas,United States
+4020,Daly City,United States
+4040,Davenport,United States
+3916,Dayton,United States
+3817,Denver,United States
+3885,Des Moines,United States
+3802,Detroit,United States
+4009,Downey,United States
+3895,Durham,United States
+3963,East Los Angeles,United States
+4045,El Cajon,United States
+3988,El Monte,United States
+3815,El Paso,United States
+4063,Elgin,United States
+3978,Elizabeth,United States
+4019,Erie,United States
+3954,Escondido,United States
+3950,Eugene,United States
+3974,Evansville,United States
+4054,Fairfield,United States
+4061,Fall River,United States
+3976,Fayetteville,United States
+3966,Flint,United States
+3957,Fontana,United States
+3981,Fort Collins,United States
+3923,Fort Lauderdale,United States
+3876,Fort Wayne,United States
+3819,Fort Worth,United States
+3877,Fremont,United States
+3829,Fresno,United States
+3964,Fullerton,United States
+4053,Gainesville,United States
+3917,Garden Grove,United States
+3874,Garland,United States
+4023,Gary,United States
+4001,Gilbert,United States
+3872,Glendale,United States
+3890,Glendale,United States
+3962,Grand Prairie,United States
+3886,Grand Rapids,United States
+4026,Green Bay,United States
+3869,Greensboro,United States
+3937,Hampton,United States
+3975,Hartford,United States
+3944,Hayward,United States
+3908,Henderson,United States
+3867,Hialeah,United States
+3947,Hollywood,United States
+3838,Honolulu,United States
+3796,Houston,United States
+3893,Huntington Beach,United States
+3920,Huntsville,United States
+3995,Independence,United States
+3804,Indianapolis,United States
+3997,Inglewood,United States
+3940,Irvine,United States
+3892,Irving,United States
+3901,Jackson,United States
+3806,Jacksonville,United States
+3864,Jersey City,United States
+4014,Joliet,United States
+3828,Kansas City,United States
+3936,Kansas City,United States
+4062,Kenosha,United States
+3910,Knoxville,United States
+4000,Lafayette,United States
+3938,Lakewood,United States
+3980,Lancaster,United States
+3979,Lansing,United States
+3907,Laredo,United States
+3824,Las Vegas,United States
+3856,Lexington-Fayette,United States
+3868,Lincoln,United States
+3902,Little Rock,United States
+4036,Livonia,United States
+3826,Long Beach,United States
+3794,Los Angeles,United States
+3858,Louisville,United States
+4015,Lowell,United States
+3882,Lubbock,United States
+3994,Macon,United States
+3875,Madison,United States
+4011,Manchester,United States
+4013,McAllen,United States
+3810,Memphis,United States
+3834,Mesa,United States
+3968,Mesquite,United States
+3931,Metairie,United States
+3839,Miami,United States
+4042,Miami Beach,United States
+4039,Midland,United States
+3811,Milwaukee,United States
+3837,Minneapolis,United States
+4041,Mission Viejo,United States
+3884,Mobile,United States
+3894,Modesto,United States
+3879,Montgomery,United States
+3942,Moreno Valley,United States
+3959,Naperville,United States
+3814,Nashville-Davidson,United States
+4044,New Bedford,United States
+3971,New Haven,United States
+3823,New Orleans,United States
+3793,New York,United States
+3855,Newark,United States
+3905,Newport News,United States
+3865,Norfolk,United States
+4046,Norman,United States
+3990,North Las Vegas,United States
+4022,Norwalk,United States
+3833,Oakland,United States
+3918,Oceanside,United States
+4064,Odessa,United States
+3821,Oklahoma City,United States
+3836,Omaha,United States
+3921,Ontario,United States
+3958,Orange,United States
+3897,Orlando,United States
+3933,Overland Park,United States
+3915,Oxnard,United States
+3986,Palmdale,United States
+3967,Paradise,United States
+3943,Pasadena,United States
+3953,Pasadena,United States
+3932,Paterson,United States
+3951,Pembroke Pines,United States
+3996,Peoria,United States
+4007,Peoria,United States
+3797,Philadelphia,United States
+3798,Phoenix,United States
+3844,Pittsburgh,United States
+3870,Plano,United States
+3930,Pomona,United States
+3820,Portland,United States
+4035,Portsmouth,United States
+3912,Providence,United States
+4016,Provo,United States
+4029,Pueblo,United States
+3854,Raleigh,United States
+3961,Rancho Cucamonga,United States
+3904,Reno,United States
+3887,Richmond,United States
+4047,Richmond,United States
+3859,Riverside,United States
+4050,Roanoke,United States
+3871,Rochester,United States
+3929,Rockford,United States
+3832,Sacramento,United States
+3841,Saint Louis,United States
+3851,Saint Paul,United States
+3860,Saint Petersburg,United States
+3952,Salem,United States
+3927,Salinas,United States
+3903,Salt Lake City,United States
+3801,San Antonio,United States
+3900,San Bernardino,United States
+4034,San Buenaventura,United States
+3799,San Diego,United States
+3805,San Francisco,United States
+3803,San Jose,United States
+4056,San Mateo,United States
+4030,Sandy,United States
+3843,Santa Ana,United States
+4025,Santa Clara,United States
+3926,Santa Clarita,United States
+4060,Santa Monica,United States
+3934,Santa Rosa,United States
+3956,Savannah,United States
+3878,Scottsdale,United States
+3816,Seattle,United States
+3880,Shreveport,United States
+3999,Simi Valley,United States
+3970,Sioux Falls,United States
+4008,South Bend,United States
+3889,Spokane,United States
+3924,Springfield,United States
+3925,Springfield,United States
+3998,Springfield,United States
+3983,Stamford,United States
+3969,Sterling Heights,United States
+3862,Stockton,United States
+3955,Sunnyvale,United States
+4043,Sunrise Manor,United States
+3935,Syracuse,United States
+3891,Tacoma,United States
+3928,Tallahassee,United States
+3849,Tampa,United States
+3919,Tempe,United States
+3984,Thousand Oaks,United States
+3848,Toledo,United States
+3972,Topeka,United States
+3949,Torrance,United States
+3822,Tucson,United States
+3835,Tulsa,United States
+3985,Vallejo,United States
+3939,Vancouver,United States
+3830,Virginia Beach,United States
+4057,Visalia,United States
+3993,Waco,United States
+3948,Warren,United States
+3813,Washington,United States
+4010,Waterbury,United States
+4017,West Covina,United States
+4004,West Valley City,United States
+4033,Westminster,United States
+3842,Wichita,United States
+4018,Wichita Falls,United States
+3899,Winston-Salem,United States
+3914,Worcester,United States
+3888,Yonkers,United States
+3492,Montevideo,Uruguay
+3506,Andijon,Uzbekistan
+3515,Angren,Uzbekistan
+3507,Buhoro,Uzbekistan
+3512,Circik,Uzbekistan
+3516,Cizah,Uzbekistan
+3511,Fargona,Uzbekistan
+3508,Karsi,Uzbekistan
+3510,Kükon,Uzbekistan
+3513,Margilon,Uzbekistan
+3504,Namangan,Uzbekistan
+3517,Navoi,Uzbekistan
+3509,Nukus,Uzbekistan
+3518,Olmalik,Uzbekistan
+3505,Samarkand,Uzbekistan
+3519,Termiz,Uzbekistan
+3503,Toskent,Uzbekistan
+3514,Ürgenc,Uzbekistan
+3537,Port-Vila,Vanuatu
+3561,Acarigua,Venezuela
+3576,Araure,Venezuela
+3546,Barcelona,Venezuela
+3553,Barinas,Venezuela
+3541,Barquisimeto,Venezuela
+3555,Baruta,Venezuela
+3552,Cabimas,Venezuela
+3571,Calabozo,Venezuela
+3539,Caracas,Venezuela
+3567,Carúpano,Venezuela
+3568,Catia La Mar,Venezuela
+3549,Ciudad Bolívar,Venezuela
+3543,Ciudad Guayana,Venezuela
+3563,Ciudad Losada,Venezuela
+3573,Ciudad Ojeda,Venezuela
+3550,Cumaná,Venezuela
+3579,El Limón,Venezuela
+3569,El Tigre,Venezuela
+3564,Guacara,Venezuela
+3566,Guanare,Venezuela
+3560,Guarenas,Venezuela
+3570,Guatire,Venezuela
+3558,Los Teques,Venezuela
+3545,Maracay,Venezuela
+3540,Maracaíbo,Venezuela
+3547,Maturín,Venezuela
+3551,Mérida,Venezuela
+3574,Ocumare del Tuy,Venezuela
+3544,Petare,Venezuela
+3572,Pozuelos,Venezuela
+3556,Puerto Cabello,Venezuela
+3562,Puerto La Cruz,Venezuela
+3559,Punto Fijo,Venezuela
+3548,San Cristóbal,Venezuela
+3578,San Felipe,Venezuela
+3577,San Fernando de Apure,Venezuela
+3557,Santa Ana de Coro,Venezuela
+3554,Turmero,Venezuela
+3542,Valencia,Venezuela
+3565,Valera,Venezuela
+3575,Valle de la Pascua,Venezuela
+3773,Biên Hoa,Vietnam
+3790,Buon Ma Thuot,Vietnam
+3777,Cam Pha,Vietnam
+3786,Cam Ranh,Vietnam
+3776,Can Tho,Vietnam
+3789,Da Lat,Vietnam
+3772,Da Nang,Vietnam
+3771,Haiphong,Vietnam
+3770,Hanoi,Vietnam
+3769,Ho Chi Minh City,Vietnam
+3784,Hong Gai,Vietnam
+3775,Hue,Vietnam
+3782,Long Xuyen,Vietnam
+3788,My Tho,Vietnam
+3778,Nam Dinh,Vietnam
+3774,Nha Trang,Vietnam
+3785,Phan Thiêt,Vietnam
+3779,Quy Nhon,Vietnam
+3781,Rach Gia,Vietnam
+3783,Thai Nguyen,Vietnam
+3787,Vinh,Vietnam
+3780,Vung Tau,Vietnam
+537,Road Town,"Virgin Islands, British"
+4067,Charlotte Amalie,"Virgin Islands, U.S."
+3536,Mata-Utu,Wallis and Futuna
+2453,El-Aaiún,Western Sahara
+1781,Aden,Yemen
+1783,Hodeida,Yemen
+1785,Ibb,Yemen
+1780,Sanaa,Yemen
+1782,Taizz,Yemen
+1784,al-Mukalla,Yemen
+1792,Beograd,Yugoslavia
+1796,Kragujevac,Yugoslavia
+1794,Niš,Yugoslavia
+1793,Novi Sad,Yugoslavia
+1797,Podgorica,Yugoslavia
+1799,Prizren,Yugoslavia
+1795,Priština,Yugoslavia
+1798,Subotica,Yugoslavia
+3166,Chingola,Zambia
+3165,Kabwe,Zambia
+3164,Kitwe,Zambia
+3168,Luanshya,Zambia
+3162,Lusaka,Zambia
+3167,Mufulira,Zambia
+3163,Ndola,Zambia
+4069,Bulawayo,Zimbabwe
+4070,Chitungwiza,Zimbabwe
+4073,Gweru,Zimbabwe
+4068,Harare,Zimbabwe
+4071,Mount Darwin,Zimbabwe
+4072,Mutare,Zimbabwe

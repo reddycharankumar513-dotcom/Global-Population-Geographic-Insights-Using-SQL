@@ -1,0 +1,36 @@
+﻿Continent,Country,Population,PopulationRank
+Africa,Nigeria,111506000,1
+Africa,Egypt,68470000,2
+Africa,Ethiopia,62565000,3
+Africa,"Congo, The Democratic Republic of the",51654000,4
+Africa,South Africa,40377000,5
+Antarctica,Antarctica,0,1
+Antarctica,French Southern territories,0,2
+Antarctica,Bouvet Island,0,3
+Antarctica,Heard Island and McDonald Islands,0,4
+Antarctica,South Georgia and the South Sandwich Islands,0,5
+Asia,China,1277558000,1
+Asia,India,1013662000,2
+Asia,Indonesia,212107000,3
+Asia,Pakistan,156483000,4
+Asia,Bangladesh,129155000,5
+Europe,Russian Federation,146934000,1
+Europe,Germany,82164700,2
+Europe,United Kingdom,59623400,3
+Europe,France,59225700,4
+Europe,Italy,57680000,5
+North America,United States,278357000,1
+North America,Mexico,98881000,2
+North America,Canada,31147000,3
+North America,Guatemala,11385000,4
+North America,Cuba,11201000,5
+Oceania,Australia,18886000,1
+Oceania,Papua New Guinea,4807000,2
+Oceania,New Zealand,3862000,3
+Oceania,Fiji Islands,817000,4
+Oceania,Solomon Islands,444000,5
+South America,Brazil,170115000,1
+South America,Colombia,42321000,2
+South America,Argentina,37032000,3
+South America,Peru,25662000,4
+South America,Venezuela,24170000,5
