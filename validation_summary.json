@@ -1,0 +1,1058 @@
+{
+  "engine": "SQLite 3.46; MySQL syntax for procedures and trigger not executed",
+  "counts": {
+    "country": 239,
+    "city": 4079,
+    "countrylanguage": 984
+  },
+  "results": {
+    "1.1": {
+      "count": 239,
+      "columns": [
+        "Code",
+        "Country"
+      ],
+      "sample": [
+        [
+          "AFG",
+          "Afghanistan"
+        ],
+        [
+          "ALB",
+          "Albania"
+        ],
+        [
+          "DZA",
+          "Algeria"
+        ],
+        [
+          "ASM",
+          "American Samoa"
+        ],
+        [
+          "AND",
+          "Andorra"
+        ],
+        [
+          "AGO",
+          "Angola"
+        ],
+        [
+          "AIA",
+          "Anguilla"
+        ],
+        [
+          "ATA",
+          "Antarctica"
+        ],
+        [
+          "ATG",
+          "Antigua and Barbuda"
+        ],
+        [
+          "ARG",
+          "Argentina"
+        ]
+      ]
+    },
+    "1.2": {
+      "count": 10,
+      "columns": [
+        "Country",
+        "Population"
+      ],
+      "sample": [
+        [
+          "Afghanistan",
+          22720000
+        ],
+        [
+          "Albania",
+          3401200
+        ],
+        [
+          "Algeria",
+          31471000
+        ],
+        [
+          "American Samoa",
+          68000
+        ],
+        [
+          "Andorra",
+          78000
+        ],
+        [
+          "Angola",
+          12878000
+        ],
+        [
+          "Anguilla",
+          8000
+        ],
+        [
+          "Antarctica",
+          0
+        ],
+        [
+          "Antigua and Barbuda",
+          68000
+        ],
+        [
+          "Argentina",
+          37032000
+        ]
+      ]
+    },
+    "1.3": {
+      "count": 155,
+      "columns": [
+        "Country",
+        "Continent"
+      ],
+      "sample": [
+        [
+          "Algeria",
+          "Africa"
+        ],
+        [
+          "Angola",
+          "Africa"
+        ],
+        [
+          "Benin",
+          "Africa"
+        ],
+        [
+          "Botswana",
+          "Africa"
+        ],
+        [
+          "British Indian Ocean Territory",
+          "Africa"
+        ],
+        [
+          "Burkina Faso",
+          "Africa"
+        ],
+        [
+          "Burundi",
+          "Africa"
+        ],
+        [
+          "Cameroon",
+          "Africa"
+        ],
+        [
+          "Cape Verde",
+          "Africa"
+        ],
+        [
+          "Central African Republic",
+          "Africa"
+        ]
+      ]
+    },
+    "1.4": {
+      "count": 24,
+      "columns": [
+        "CityID",
+        "City",
+        "CountryCode",
+        "Population"
+      ],
+      "sample": [
+        [
+          1024,
+          "Mumbai (Bombay)",
+          "IND",
+          10500000
+        ],
+        [
+          2331,
+          "Seoul",
+          "KOR",
+          9981619
+        ],
+        [
+          206,
+          "São Paulo",
+          "BRA",
+          9968485
+        ],
+        [
+          1890,
+          "Shanghai",
+          "CHN",
+          9696300
+        ],
+        [
+          939,
+          "Jakarta",
+          "IDN",
+          9604900
+        ],
+        [
+          2822,
+          "Karachi",
+          "PAK",
+          9269265
+        ],
+        [
+          3357,
+          "Istanbul",
+          "TUR",
+          8787958
+        ],
+        [
+          2515,
+          "Ciudad de México",
+          "MEX",
+          8591309
+        ],
+        [
+          3580,
+          "Moscow",
+          "RUS",
+          8389200
+        ],
+        [
+          3793,
+          "New York",
+          "USA",
+          8008278
+        ]
+      ]
+    },
+    "2.1": {
+      "count": 4079,
+      "columns": [
+        "CityID",
+        "City",
+        "Country"
+      ],
+      "sample": [
+        [
+          3,
+          "Herat",
+          "Afghanistan"
+        ],
+        [
+          1,
+          "Kabul",
+          "Afghanistan"
+        ],
+        [
+          4,
+          "Mazar-e-Sharif",
+          "Afghanistan"
+        ],
+        [
+          2,
+          "Qandahar",
+          "Afghanistan"
+        ],
+        [
+          34,
+          "Tirana",
+          "Albania"
+        ],
+        [
+          35,
+          "Alger",
+          "Algeria"
+        ],
+        [
+          38,
+          "Annaba",
+          "Algeria"
+        ],
+        [
+          39,
+          "Batna",
+          "Algeria"
+        ],
+        [
+          43,
+          "Biskra",
+          "Algeria"
+        ],
+        [
+          44,
+          "Blida (el-Boulaida)",
+          "Algeria"
+        ]
+      ]
+    },
+    "2.2": {
+      "count": 239,
+      "columns": [
+        "Country",
+        "CapitalCity"
+      ],
+      "sample": [
+        [
+          "Afghanistan",
+          "Kabul"
+        ],
+        [
+          "Albania",
+          "Tirana"
+        ],
+        [
+          "Algeria",
+          "Alger"
+        ],
+        [
+          "American Samoa",
+          "Fagatogo"
+        ],
+        [
+          "Andorra",
+          "Andorra la Vella"
+        ],
+        [
+          "Angola",
+          "Luanda"
+        ],
+        [
+          "Anguilla",
+          "The Valley"
+        ],
+        [
+          "Antarctica",
+          null
+        ],
+        [
+          "Antigua and Barbuda",
+          "Saint John´s"
+        ],
+        [
+          "Argentina",
+          "Buenos Aires"
+        ]
+      ]
+    },
+    "2.3": {
+      "count": 30670,
+      "columns": [
+        "Country",
+        "City",
+        "Language"
+      ],
+      "sample": [
+        [
+          "Afghanistan",
+          "Herat",
+          "Balochi"
+        ],
+        [
+          "Afghanistan",
+          "Herat",
+          "Dari"
+        ],
+        [
+          "Afghanistan",
+          "Herat",
+          "Pashto"
+        ],
+        [
+          "Afghanistan",
+          "Herat",
+          "Turkmenian"
+        ],
+        [
+          "Afghanistan",
+          "Herat",
+          "Uzbek"
+        ],
+        [
+          "Afghanistan",
+          "Kabul",
+          "Balochi"
+        ],
+        [
+          "Afghanistan",
+          "Kabul",
+          "Dari"
+        ],
+        [
+          "Afghanistan",
+          "Kabul",
+          "Pashto"
+        ],
+        [
+          "Afghanistan",
+          "Kabul",
+          "Turkmenian"
+        ],
+        [
+          "Afghanistan",
+          "Kabul",
+          "Uzbek"
+        ]
+      ]
+    },
+    "2.4": {
+      "count": 7,
+      "columns": [
+        "Code",
+        "Country"
+      ],
+      "sample": [
+        [
+          "ATA",
+          "Antarctica"
+        ],
+        [
+          "BVT",
+          "Bouvet Island"
+        ],
+        [
+          "IOT",
+          "British Indian Ocean Territory"
+        ],
+        [
+          "ATF",
+          "French Southern territories"
+        ],
+        [
+          "HMD",
+          "Heard Island and McDonald Islands"
+        ],
+        [
+          "SGS",
+          "South Georgia and the South Sandwich Islands"
+        ],
+        [
+          "UMI",
+          "United States Minor Outlying Islands"
+        ]
+      ]
+    },
+    "3.1": {
+      "count": 7,
+      "columns": [
+        "Continent",
+        "TotalCountries"
+      ],
+      "sample": [
+        [
+          "Africa",
+          58
+        ],
+        [
+          "Antarctica",
+          5
+        ],
+        [
+          "Asia",
+          51
+        ],
+        [
+          "Europe",
+          46
+        ],
+        [
+          "North America",
+          37
+        ],
+        [
+          "Oceania",
+          28
+        ],
+        [
+          "South America",
+          14
+        ]
+      ]
+    },
+    "3.2": {
+      "count": 7,
+      "columns": [
+        "Continent",
+        "TotalPopulation"
+      ],
+      "sample": [
+        [
+          "Asia",
+          3705025700
+        ],
+        [
+          "Africa",
+          784475000
+        ],
+        [
+          "Europe",
+          730074600
+        ],
+        [
+          "North America",
+          482993000
+        ],
+        [
+          "South America",
+          345780000
+        ],
+        [
+          "Oceania",
+          30401150
+        ],
+        [
+          "Antarctica",
+          0
+        ]
+      ]
+    },
+    "3.3": {
+      "count": 7,
+      "columns": [
+        "Continent",
+        "AveragePopulation"
+      ],
+      "sample": [
+        [
+          "Asia",
+          72647562.75
+        ],
+        [
+          "South America",
+          24698571.43
+        ],
+        [
+          "Europe",
+          15871186.96
+        ],
+        [
+          "Africa",
+          13525431.03
+        ],
+        [
+          "North America",
+          13053864.86
+        ],
+        [
+          "Oceania",
+          1085755.36
+        ],
+        [
+          "Antarctica",
+          0.0
+        ]
+      ]
+    },
+    "3.4": {
+      "count": 3,
+      "columns": [
+        "Continent",
+        "TotalPopulation"
+      ],
+      "sample": [
+        [
+          "Asia",
+          3705025700
+        ],
+        [
+          "Africa",
+          784475000
+        ],
+        [
+          "Europe",
+          730074600
+        ]
+      ]
+    },
+    "4.1": {
+      "count": 10,
+      "columns": [
+        "Country",
+        "Continent",
+        "Population"
+      ],
+      "sample": [
+        [
+          "China",
+          "Asia",
+          1277558000
+        ],
+        [
+          "India",
+          "Asia",
+          1013662000
+        ],
+        [
+          "United States",
+          "North America",
+          278357000
+        ],
+        [
+          "Indonesia",
+          "Asia",
+          212107000
+        ],
+        [
+          "Brazil",
+          "South America",
+          170115000
+        ],
+        [
+          "Pakistan",
+          "Asia",
+          156483000
+        ],
+        [
+          "Russian Federation",
+          "Europe",
+          146934000
+        ],
+        [
+          "Bangladesh",
+          "Asia",
+          129155000
+        ],
+        [
+          "Japan",
+          "Asia",
+          126714000
+        ],
+        [
+          "Nigeria",
+          "Africa",
+          111506000
+        ]
+      ]
+    },
+    "4.2": {
+      "count": 35,
+      "columns": [
+        "Continent",
+        "Country",
+        "Population",
+        "PopulationRank"
+      ],
+      "sample": [
+        [
+          "Africa",
+          "Nigeria",
+          111506000,
+          1
+        ],
+        [
+          "Africa",
+          "Egypt",
+          68470000,
+          2
+        ],
+        [
+          "Africa",
+          "Ethiopia",
+          62565000,
+          3
+        ],
+        [
+          "Africa",
+          "Congo, The Democratic Republic of the",
+          51654000,
+          4
+        ],
+        [
+          "Africa",
+          "South Africa",
+          40377000,
+          5
+        ],
+        [
+          "Antarctica",
+          "Antarctica",
+          0,
+          1
+        ],
+        [
+          "Antarctica",
+          "French Southern territories",
+          0,
+          2
+        ],
+        [
+          "Antarctica",
+          "Bouvet Island",
+          0,
+          3
+        ],
+        [
+          "Antarctica",
+          "Heard Island and McDonald Islands",
+          0,
+          4
+        ],
+        [
+          "Antarctica",
+          "South Georgia and the South Sandwich Islands",
+          0,
+          5
+        ]
+      ]
+    },
+    "4.3": {
+      "count": 239,
+      "columns": [
+        "Country",
+        "Continent",
+        "Population",
+        "PopulationSharePct"
+      ],
+      "sample": [
+        [
+          "Nigeria",
+          "Africa",
+          111506000,
+          14.21
+        ],
+        [
+          "Egypt",
+          "Africa",
+          68470000,
+          8.73
+        ],
+        [
+          "Ethiopia",
+          "Africa",
+          62565000,
+          7.98
+        ],
+        [
+          "Congo, The Democratic Republic of the",
+          "Africa",
+          51654000,
+          6.58
+        ],
+        [
+          "South Africa",
+          "Africa",
+          40377000,
+          5.15
+        ],
+        [
+          "Tanzania",
+          "Africa",
+          33517000,
+          4.27
+        ],
+        [
+          "Algeria",
+          "Africa",
+          31471000,
+          4.01
+        ],
+        [
+          "Kenya",
+          "Africa",
+          30080000,
+          3.83
+        ],
+        [
+          "Sudan",
+          "Africa",
+          29490000,
+          3.76
+        ],
+        [
+          "Morocco",
+          "Africa",
+          28351000,
+          3.61
+        ]
+      ]
+    },
+    "4.4": {
+      "count": 43,
+      "columns": [
+        "Country",
+        "Continent",
+        "Population",
+        "ContinentAverage"
+      ],
+      "sample": [
+        [
+          "Nigeria",
+          "Africa",
+          111506000,
+          13525431.03
+        ],
+        [
+          "Egypt",
+          "Africa",
+          68470000,
+          13525431.03
+        ],
+        [
+          "Ethiopia",
+          "Africa",
+          62565000,
+          13525431.03
+        ],
+        [
+          "Congo, The Democratic Republic of the",
+          "Africa",
+          51654000,
+          13525431.03
+        ],
+        [
+          "South Africa",
+          "Africa",
+          40377000,
+          13525431.03
+        ],
+        [
+          "Tanzania",
+          "Africa",
+          33517000,
+          13525431.03
+        ],
+        [
+          "Algeria",
+          "Africa",
+          31471000,
+          13525431.03
+        ],
+        [
+          "Kenya",
+          "Africa",
+          30080000,
+          13525431.03
+        ],
+        [
+          "Sudan",
+          "Africa",
+          29490000,
+          13525431.03
+        ],
+        [
+          "Morocco",
+          "Africa",
+          28351000,
+          13525431.03
+        ]
+      ]
+    },
+    "5.1": {
+      "count": 51,
+      "columns": [
+        "Code",
+        "Country",
+        "Population"
+      ],
+      "sample": [
+        [
+          "AFG",
+          "Afghanistan",
+          22720000
+        ],
+        [
+          "ARM",
+          "Armenia",
+          3520000
+        ],
+        [
+          "AZE",
+          "Azerbaijan",
+          7734000
+        ],
+        [
+          "BHR",
+          "Bahrain",
+          617000
+        ],
+        [
+          "BGD",
+          "Bangladesh",
+          129155000
+        ],
+        [
+          "BTN",
+          "Bhutan",
+          2124000
+        ],
+        [
+          "BRN",
+          "Brunei",
+          328000
+        ],
+        [
+          "KHM",
+          "Cambodia",
+          11168000
+        ],
+        [
+          "CHN",
+          "China",
+          1277558000
+        ],
+        [
+          "CYP",
+          "Cyprus",
+          754700
+        ]
+      ]
+    },
+    "5.2": {
+      "count": 5,
+      "columns": [
+        "CityID",
+        "City",
+        "Country",
+        "Population"
+      ],
+      "sample": [
+        [
+          1024,
+          "Mumbai (Bombay)",
+          "India",
+          10500000
+        ],
+        [
+          1025,
+          "Delhi",
+          "India",
+          7206704
+        ],
+        [
+          1026,
+          "Calcutta [Kolkata]",
+          "India",
+          4399819
+        ],
+        [
+          1027,
+          "Chennai (Madras)",
+          "India",
+          3841396
+        ],
+        [
+          1028,
+          "Hyderabad",
+          "India",
+          2964638
+        ]
+      ]
+    },
+    "5.3": {
+      "count": 239,
+      "columns": [
+        "Country",
+        "OfficialLanguageCount"
+      ],
+      "sample": [
+        [
+          "South Africa",
+          4
+        ],
+        [
+          "Switzerland",
+          4
+        ],
+        [
+          "Belgium",
+          3
+        ],
+        [
+          "Bolivia",
+          3
+        ],
+        [
+          "Luxembourg",
+          3
+        ],
+        [
+          "Peru",
+          3
+        ],
+        [
+          "Singapore",
+          3
+        ],
+        [
+          "Vanuatu",
+          3
+        ],
+        [
+          "Afghanistan",
+          2
+        ],
+        [
+          "American Samoa",
+          2
+        ]
+      ]
+    },
+    "5.4": {
+      "count": 1,
+      "columns": [
+        "Continent",
+        "TotalCountries",
+        "TotalPopulation",
+        "AveragePopulation",
+        "HighestPopulation",
+        "LowestPopulation"
+      ],
+      "sample": [
+        [
+          "Asia",
+          51,
+          3705025700,
+          72647562.75,
+          1277558000,
+          286000
+        ]
+      ]
+    },
+    "6.3": {
+      "count": 1,
+      "columns": [
+        "AuditID",
+        "CityID",
+        "CityName",
+        "CountryCode",
+        "OldPopulation",
+        "NewPopulation",
+        "ChangedAt"
+      ],
+      "sample": [
+        [
+          1,
+          1024,
+          "Mumbai (Bombay)",
+          "IND",
+          10500000,
+          10501000,
+          "2026-12-12 14:52:18"
+        ]
+      ]
+    },
+    "6.4": {
+      "count": 1,
+      "columns": [
+        "AuditID",
+        "CityID",
+        "CityName",
+        "CountryCode",
+        "OldPopulation",
+        "NewPopulation",
+        "PopulationChange",
+        "ChangedAt"
+      ],
+      "sample": [
+        [
+          1,
+          1024,
+          "Mumbai (Bombay)",
+          "IND",
+          10500000,
+          10501000,
+          1000,
+          "2026-12-12 14:52:18"
+        ]
+      ]
+    }
+  }
+}
